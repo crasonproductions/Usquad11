@@ -2,7 +2,7 @@
 (function(){
 "use strict";
 function caja(titulo,ayuda,html,seg,[win,lose],init){
-  const o=document.createElement("div");o.className="cg-game bg";
+  const o=document.createElement("div");o.className="cg-game mbol";
   o.innerHTML=`<p><b class="d">${titulo}</b><br>${ayuda}</p><p class="bg-t d"></p>${html}<button class="nv-b2 d bg-x">SALIR</button>`;
   document.body.appendChild(o);
   let run=1,t=seg,last=performance.now();
@@ -63,7 +63,7 @@ setInterval(()=>{
   tab?.classList.toggle("rojo",n>0);
 },400);
 document.head.insertAdjacentHTML("beforeend",`<style>.evx-b.rojo,.nv-tab.rojo{position:relative}.evx-b.rojo::after,.nv-tab.rojo::after{content:"";position:absolute;top:6px;right:6px;width:14px;height:14px;border-radius:50%;background:#ef1d2f;border:2px solid #fff;box-shadow:0 0 10px #ef1d2f}
-.bg{touch-action:none;user-select:none;-webkit-user-select:none;overflow:auto}.bg p{margin:0;padding:0 12px}.bg-t{font-size:28px;color:#ffe7a3}
+.mbol{touch-action:none;user-select:none;-webkit-user-select:none;overflow:auto}.mbol p{margin:0;padding:0 12px}.bg-t{font-size:28px;color:#ffe7a3}
 .bg-sky,.bg-area{position:relative;width:min(88vw,380px);height:min(42vh,340px);border:2px solid #e9c25c;border-radius:14px;background:#08184a;overflow:hidden;flex:none}
 .bg-sky span{position:absolute;left:calc(50% - 24px);bottom:0;font-size:48px;transition:bottom .5s}
 .bg-bar{position:relative;width:min(88vw,380px);height:20px;border-radius:10px;background:#000;overflow:hidden;flex:none}.bg-bar u{position:absolute;left:68%;width:18%;height:100%;background:#16a34a}.bg-bar i{position:absolute;height:100%;width:0;border-right:4px solid #fff;background:#fff5}
