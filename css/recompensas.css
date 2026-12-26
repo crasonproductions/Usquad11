@@ -1,0 +1,29 @@
+#rw{position:fixed;inset:0;z-index:1250;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;overflow:hidden;background:radial-gradient(circle,#2a1b6e,#05040d 75%);color:#fff;text-align:center}
+#rw>*{position:relative}
+#rw h2{font-size:38px;margin:0}
+#rw ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:640px;max-height:60vh;overflow:auto}
+#rw li{width:120px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;border:2px solid #facc15;border-radius:12px;background:#120c33;animation:rw-pop .45s cubic-bezier(.2,1.6,.4,1) both}
+#rw li img,#rw li i{width:56px;height:56px;object-fit:contain;font:normal 40px/56px sans-serif}
+#rw li b{font-size:28px;color:#facc15}
+.rw-box{background:none;border:0;cursor:pointer;animation:rw-float 1.4s ease-in-out infinite}
+.rw-box img{width:min(220px,55vw);filter:drop-shadow(0 0 24px #facc15)}
+.rw-box.go{animation:rw-shake .13s linear 7}
+#rw.boom::after{content:"";position:absolute;inset:0;background:#fff;animation:rw-fade .4s both reverse}
+#rw .rw-rays{position:absolute;width:200vmax;height:200vmax;left:calc(50% - 100vmax);top:calc(50% - 100vmax);background:repeating-conic-gradient(#facc1518 0 8deg,#0000 8deg 20deg);animation:rw-spin 18s linear infinite;pointer-events:none}
+#gacha #cs.fast .cardw{animation:rw-pop .7s cubic-bezier(.2,1.6,.4,1) both}
+.rw-lv{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+@keyframes rw-pop{from{opacity:0;scale:.2;rotate:-12deg}}
+@keyframes rw-float{50%{translate:0 -12px}}
+@keyframes rw-shake{25%{rotate:-9deg}75%{rotate:9deg;scale:1.12}}
+@keyframes rw-fade{from{opacity:0}}
+@keyframes rw-spin{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){#rw *,#rw::after{animation:none!important}}
+/* sin barra de desplazamiento mientras las cartas se acomodan */
+#rw ul{padding:16px;scrollbar-width:none}
+#gacha,#gacha *,#rw *{scrollbar-width:none}
+#rw ::-webkit-scrollbar,#gacha ::-webkit-scrollbar{display:none}
+
+/* número de las cartas de River y Boca */
+.card.full>img[src^="img/arg/"]+.fg{font-size:1.1em!important;padding:.02em .3em;border:1px solid #fff6}
+
+.card.full>img[src^="img/global/"]+.fg{font-size:1.1em!important;padding:.02em .3em;border:1px solid #fff6;background:#000c}

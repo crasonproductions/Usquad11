@@ -1,0 +1,219 @@
+﻿Poné cada imagen en esta carpeta con el nombre del jugador (.png, .jpg, .jpeg o .webp).
+
+Abdou Diallo
+Achraf Hakimi
+Adrien Rabiot
+Alessandro Bastoni
+Alexander Isak
+Alexandre Lacazette
+Alexis Mac Allister
+Alexis Sánchez
+Alisson
+Alisson Becker
+Alphonse Areola
+Alphonso Davies
+Ander Herrera
+Andy Robertson
+Antoine Griezmann
+Antonio Rüdiger
+Arda Güler
+Arturo Vidal
+Aurélien Tchouaméni
+Axel Witsel
+Bernardo Silva
+Bradley Barcola
+Bruno Fernandes
+Bruno Guimarães
+Bryan Mbeumo
+Carlos Bacca
+Carlos Soler
+Casemiro
+Christian Pulisic
+Cole Palmer
+Cristian Romero
+Dani Carvajal
+Dani Olmo
+Danilo Pereira
+Darwin Núñez
+David Alaba
+David Luiz
+Declan Rice
+Dejan Kulusevski
+Dele Alli
+Dominik Szoboszlai
+Dušan Vlahović
+Désiré Doué
+Ederson
+Edinson Cavani
+Edson Álvarez
+Eduardo Camavinga
+Emil Forsberg
+Emiliano Martínez
+Enzo Fernández
+Eric Choupo-Moting
+Fabinho
+Fabián Ruiz
+Federico Chiesa
+Ferland Mendy
+Frenkie de Jong
+Gabriel Jesus
+Gabriel Magalhães
+Gabriel Martinelli
+Gavi
+Georginio Wijnaldum
+Gianluigi Donnarumma
+Giovani dos Santos
+Gonçalo Ramos
+Granit Xhaka
+Grzegorz Krychowiak
+Hakan Çalhanoğlu
+Hakim Ziyech
+Harry Kane
+Hirving Lozano
+Hugo Lloris
+Iago Aspas
+Idrissa Gueye
+Isco
+Ivan Perišić
+Jack Grealish
+James Maddison
+James Rodríguez
+Jarrod Bowen
+Javier Hernández
+John Stones
+Jonathan David
+Jordan Henderson
+Jordan Pickford
+Jorginho
+Joshua Kimmich
+João Neves
+Joško Gvardiol
+Juan Bernat
+Juan Cuadrado
+Jules Koundé
+Julian Draxler
+Julio Enciso
+Julián Álvarez
+Kai Havertz
+Kalidou Koulibaly
+Kaoru Mitoma
+Karim Benzema
+Keisuke Honda
+Kevin De Bruyne
+Kevin Trapp
+Keylor Navas
+Ki Sung-yueng
+Kieran Trippier
+Kim Min-jae
+Kyle Walker
+Lautaro Martínez
+Layvin Kurzawa
+Leandro Paredes
+Lee Kang-in
+Lucas Beraldo
+Lucas Chevalier
+Lucas Hernández
+Lucas Moura
+Lucas Paquetá
+Lucas Vázquez
+Luis Díaz
+Luis Suárez
+Luka Modrić
+Luke Shaw
+Manuel Akanji
+Manuel Ugarte
+Marc-André ter Stegen
+Marcel Sabitzer
+Marco Asensio
+Marcus Rashford
+Mario Balotelli
+Mario Götze
+Marko Arnautović
+Marquinhos
+Martin Ødegaard
+Mason Mount
+Mateo Kovačić
+Mauro Icardi
+Mehdi Taremi
+Memphis Depay
+Mike Maignan
+Mikel Oyarzabal
+Milan Škriniar
+Mohamed Salah
+Moisés Caicedo
+N'Golo Kanté
+Naby Keïta
+Nemanja Matić
+Nico Williams
+Nicolò Barella
+Noussair Mazraoui
+Nuno Mendes
+Oleksandr Zinchenko
+Olivier Giroud
+Ollie Watkins
+Ousmane Dembélé
+Pablo Sarabia
+Paolo Guerrero
+Patrik Schick
+Paul Pogba
+Pierre-Emerick Aubameyang
+Pierre-Emile Højbjerg
+Piotr Zieliński
+Presnel Kimpembe
+Rafael Leão
+Raheem Sterling
+Randal Kolo Muani
+Raphinha
+Rasmus Højlund
+Raúl Jiménez
+Richarlison
+Riyad Mahrez
+Robert Lewandowski
+Roberto Firmino
+Rodrigo Bentancur
+Rodrigo De Paul
+Rodrygo
+Romelu Lukaku
+Ronald Araújo
+Sadio Mané
+Sandro Tonali
+Santiago Giménez
+Seamus Coleman
+Serge Aurier
+Sergej Milinković-Savić
+Sergio Ramos
+Shinji Kagawa
+Sofyan Amrabat
+Son Heung-min
+Takefusa Kubo
+Thibaut Courtois
+Thilo Kehrer
+Thomas Meunier
+Théo Hernández
+Tomáš Souček
+Trent Alexander-Arnold
+Unai Simón
+Victor Lindelöf
+Victor Moses
+Victor Osimhen
+Virgil van Dijk
+Vitinha
+Warren Zaïre-Emery
+Wataru Endo
+Wilfred Ndidi
+Wilfried Zaha
+William Saliba
+Willian
+Willian Pacho
+Wojciech Szczęsny
+Xavi Simons
+Xherdan Shaqiri
+Yann Sommer
+Yannick Carrasco
+Yassine Bounou
+Youri Tielemans
+Álvaro Morata
+Ángel Di María
+Éder Militão
+Édouard Mendy
+İlkay Gündoğan

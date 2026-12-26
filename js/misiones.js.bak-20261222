@@ -1,0 +1,86 @@
+/* Misiones, sonidos y rivales con identidad propia */
+(()=>{
+const A="assets/sonidos/",K="assets/navidad/kit/",on=()=>S.sfx!==false;
+/* ---- audio de partido ---- */
+const au=(f,v,loop)=>{const a=new Audio(A+f+".mp3");a.volume=v;a.loop=!!loop;return a};
+const amb=[au("amb1",.12,1),au("amb2",.08,1)],live={};
+const stop=k=>{live[k]&&live[k].pause()};
+const fx=(k,f,v)=>{stop(k);(live[k]=au(f,v)).play().catch(()=>{})};
+let fin=false,seen=null;
+setInterval(()=>{const f=document.getElementById("vsf"),w=f&&f.contentWindow;
+ if(!w||!w.snd){amb.forEach(a=>a.pause());if(!f){stop("gol");seen=null}return}
+ if(seen!==w.snd){const old=w.snd;fin=false;seen=w.snd=k=>{if(!w.eval("SON"))return;
+  if(k==="kick"||k==="shot"){fin=false;fx("kick","patada",k==="shot"?.45:.3)}
+  else if(k==="goal")fx("gol","gol",.3);
+  else if(k==="end"){fin=true;fx("end","final",.3)}
+  else{fin=false;old(k)}}}
+ const q=w.eval("typeof SON!='undefined'&&SON&&!(typeof S!='undefined'&&S.pz)")&&!fin;
+ amb.forEach(a=>q?a.paused&&a.play().catch(()=>{}):a.pause())},250);
+/* ---- sonidos de interfaz ---- */
+let ac;
+const NT={clic:[620],cat:[440,560],ok:[523,659,784],coin:[988,1319,1568],aviso:[880,660],ui:[330,495]};
+const ui=k=>{if(!on())return;try{ac=ac||new AudioContext();ac.resume();NT[k].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.07;o.type=k==="coin"?"triangle":"sine";o.frequency.value=f;g.gain.setValueAtTime(.09,t);g.gain.exponentialRampToValueAtTime(.001,t+.12);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.13)})}catch(e){}};
+document.addEventListener("click",e=>{const b=e.target.closest("button,[data-go]");if(!b||b.dataset.mx)return;ui(b.matches("[data-go]")?"cat":b.closest("#modal,#drawer,#picker")?"ui":"clic")},true);
+/* ---- rivales ---- */
+const pick=a=>a[Math.random()*a.length|0];
+const nombre=()=>pick(["Atlético","Deportivo","Real","Sporting","Unión","Racing","Inter","Club"])+" "+pick(["Halcones","del Sur","Pampa","Cóndor","Ribera","Aurora","Puerto","Titanes","Lobos","Cometa"]);
+const dt=()=>pick(["Nico","Tomi","Lucho","Santi","Bruno","Fede","Maxi","Joaco"])+pick(["Ferreyra","Aguirre","Sosa","Lucero","Benítez","Ojeda"]);
+const hash=s=>[...s].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);
+window.rivalCrest=(n,w)=>{if(n==="BRASIL 1970")return`<img src="assets/br70/escudo.png" alt="Brasil" style="display:block;margin:auto;width:${w}px">`;const h=hash(n),c=(h%360),c2=(c+150+(h>>9)%60)%360,
+ sh=["M5 5H95V55Q90 95 50 112Q10 95 5 55Z","M50 3L95 20V70L50 112L5 70V20Z","M50 8a50 50 0 1 1-.1 0Z","M8 8Q50 -4 92 8L85 80L50 112L15 80Z"][(h>>3)%4],
+ pt=["M38 0H62V115H38Z","M0 45H100V68H0Z","M0 0L100 115H70L0 35Z","M50 0H100V115H50Z"][(h>>5)%4],id="rc"+(window.U11N=(window.U11N||0)+1);
+ return`<svg width="${w}" height="${w*1.15}" viewBox="0 0 100 115" style="display:block;margin:auto"><clipPath id="${id}"><path d="${sh}"/></clipPath><g clip-path="url(#${id})"><rect width="100" height="115" fill="hsl(${c} 75% 38%)"/><path d="${pt}" fill="hsl(${c2} 85% 60%)"/></g><path d="${sh}" fill="none" stroke="#fff" stroke-width="4"/><circle cx="50" cy="56" r="23" fill="#07163c"/><text x="50" y="64" text-anchor="middle" font-size="22" font-weight="900" fill="#ffd21f">${n.split(" ").map(x=>x[0]).join("").slice(0,3).toUpperCase()}</text></svg>`};
+window.U11CFG=(c,ev)=>{if(!ev||!ev.rv||/rival|^ia$/i.test(ev.rv)){c.n1=nombre().toUpperCase();if(ev)ev.rv=c.n1}
+ const h=hash(c.n1);Object.assign(c.kits[1],{m:`hsl(${h%360},75%,38%)`,s:"#ffffff",so:`hsl(${h%360},75%,38%)`,pat:["band","hoops"][h%2]});window.U11RV=c.n1;window.U11DT=dt()};
+/* ---- misiones ---- */
+const C={d:"Diarias",w:"Semanales",t:"Temporada",n:"Navidad",l:"Logros"};
+/* id, cat, nombre, descripción, contador, meta, premio, destino */
+const M=[
+["d1","d","Juega 2 partidos","Cualquier modo.","pj",2,{gold:1000}],["d2","d","Marca 3 goles","En cualquier modo.","gol",3,{xp:500}],["d3","d","Juega en Rivals","Termina 1 partido de Division Rivals.","riv",1,{spins:{estrellas:1}},"eventos"],["d4","d","Mejora un jugador","Entrena a un jugador.","up",1,{gold:1000},"equipo"],["d5","d","Abre un giro","Consigue 1 carta en Giros.","pull",1,{pp:100},"giros"],
+["w1","w","Gana 5 partidos","Victorias de la semana.","win",5,{gold:4000}],["w2","w","Marca 15 goles","Goles de la semana.","gol",15,{reds:1500}],["w3","w","Valla invicta","2 partidos sin recibir goles.","cs",2,{pp:500}],
+["t1","t","Juega 30 partidos","Toda la temporada.","pj",30,{reds:4000}],["t2","t","Gana 20 partidos","Toda la temporada.","win",20,{gold:15000}],["t3","t","Abre 25 giros","Cartas conseguidas.","pull",25,{pp:1500},"giros"],
+["n1","n","Goleador navideño","Marca 10 goles.","gol",10,{tickets:3}],["n2","n","Espíritu ganador","Gana 3 partidos.","win",3,{stars:10}],["n3","n","Regalo bajo el árbol","Abre 5 giros.","pull",5,{tickets:2},"giros"],
+["l1","l","Debut","Juega tu primer partido.","pj",1,{gold:500}],["l2","l","Cien goles","Marca 100 goles.","gol",100,{reds:8000}],["l3","l","Leyenda","Gana 50 partidos.","win",50,{gold:30000}],["l4","l","Coleccionista","Consigue 100 cartas.","pull",100,{pp:3000},"giros"]];
+const sum=o=>typeof o==="number"?o:o&&typeof o==="object"?Object.values(o).reduce((a,x)=>a+sum(x),0):0;
+const st=()=>({pj:0,gol:0,win:0,cs:0,riv:0,...S.mst,up:sum(S.up),pull:S.pulls||0});
+const day=()=>new Date().toLocaleDateString("sv"),wk=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5+3)/7|0;
+const per=c=>{const key={d:day(),w:wk(),t:"T1",n:"nav26",l:"all"}[c],m=S.ms=S.ms||{seen:{}};
+ if(!m[c]||m[c].k!==key){m[c]={k:key,b:c==="l"?{}:st(),got:{}};M.filter(x=>x[1]===c).forEach(x=>delete m.seen[x[0]]);save()}return m[c]};
+const val=x=>Math.min(x[5],Math.max(0,st()[x[4]]-(per(x[1]).b[x[4]]||0)));
+/* el progreso completado no se pierde si el contador baja */
+const done=x=>!!(per(x[1]),S.ms.seen[x[0]]),got=x=>!!per(x[1]).got[x[0]],ready=c=>M.filter(x=>(!c||x[1]===c)&&done(x)&&!got(x));
+window.addEventListener("message",e=>{const f=document.getElementById("vsf"),d=e.data;if(!f||e.source!==f.contentWindow||!d||d.k!=="end")return;
+ const[a,b]=d.sc,m=S.mst=S.mst||{};for(const[k,n]of[["pj",1],["gol",a],["win",+(a>b)],["cs",+!b],["riv",+!!U11.getEvc()?.rd]])m[k]=(m[k]||0)+n;save()});
+const IC={gold:["oro",""],reds:["ucoin",""],pp:["puntos","Puntos de mejora"],xp:["estrella","XP"],tickets:["ticket","Tickets navideños"],stars:["estrella","Estrellas"],spins:["regalo","Giro"]};
+const rw=r=>{const k=Object.keys(r)[0];return`<img src="${k==="xp"?K+"estrella":"assets/navidad/ic-"+IC[k][0]}.png" alt=""><b>x${fmt(k==="spins"?sum(r[k]):r[k])}<small>${IC[k][1]}</small></b>`};
+let tab="d";
+const left=()=>{const n=new Date(),t=new Date(n);t.setHours(24,0,0,0);if(tab==="w")t.setDate(t.getDate()+(7-t.getDay())%7);const m=(t-n)/6e4|0;return tab==="d"||tab==="w"?`Termina en ${m/60|0} h ${m%60} min`:"Sin apuro"};
+GO.misiones=()=>{const L=M.filter(x=>x[1]===tab),ok=L.filter(done).length;
+ return`<div class="mx"><div class="mx-snow"></div><nav>${Object.entries(C).map(([c,n])=>`<button data-mx="tab:${c}" class="${c===tab?"on":""}">${n}${ready(c).length?`<i>${ready(c).length}</i>`:""}</button>`).join("")}<button data-mx="son">${on()?"🔊 Sonidos sí":"🔇 Sonidos no"}</button></nav><section><header><h2>Misiones ${C[tab]}</h2><p>${left()}</p><p>Completadas: ${ok}/${L.length}</p><u><s style="width:${ok/L.length*100}%"></s></u></header>${L.map(x=>`<article class="${done(x)&&!got(x)?"ok":""}"><div><h3>${x[2]}</h3><p>${x[3]}</p></div><div class="pg">${done(x)?x[5]:val(x)}/${x[5]}<u><s style="width:${(done(x)?1:val(x)/x[5])*100}%"></s></u></div><span>${rw(x[6])}</span>${got(x)?"<em>✔ Reclamada</em>":done(x)?`<button class="cl" data-mx="get:${x[0]}">Reclamar</button>`:`<button data-mx="go:${x[7]||"partidos"}">Ir</button>`}</article>`).join("")}<button class="cl all" data-mx="all" ${ready().length?"":"disabled"}>Reclamar todo (${ready().length})</button></section></div>`};
+delete LOCK.misiones;
+const badge=()=>{const b=document.querySelector('#dock [data-go="misiones"]');if(!b)return;const n=ready().length;let i=b.querySelector("i");if(!n){i&&i.remove();return}if(!i){i=document.createElement("i");i.className="mx-n";b.append(i)}if(i.textContent!=n){i.textContent=n;i.style.animation="none";void i.offsetWidth;i.style.animation=""}};
+const h0=hud;hud=()=>{h0();badge();document.body.classList.toggle("tnd",cur==="tienda")};
+const paint=()=>{if(cur==="misiones")go("misiones")};
+const pop=(t,s)=>{document.querySelector(".mx-pop")?.remove();const d=document.createElement("div");d.className="mx-pop";d.innerHTML=`<img src="${K}regalo-rojo.png" alt=""><div><b>${t}</b>${s}</div>`;document.body.append(d);setTimeout(()=>d.remove(),3500)};
+function claim(list){const got_=[];list.forEach(x=>{if(!done(x)||got(x))return;per(x[1]).got[x[0]]=1;const r=x[6];giveRw(r);if(r.tickets)NAVIDAD.state().tickets+=r.tickets;if(r.stars)NAVIDAD.state().stars+=r.stars;got_.push(rw(r))});
+ if(!got_.length)return;save();hud();paint();ui("coin");const d=document.createElement("div");d.className="mx-win";d.innerHTML=`<div><h2>¡Recompensa obtenida!</h2><p>${got_.map(g=>`<span>${g}</span>`).join("")}</p><button class="cl" data-mx="close">Seguir</button></div>`;document.body.append(d)}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-mx]");if(!t)return;const[a,v]=t.dataset.mx.split(":");
+ if(a==="tab"){tab=v;ui("cat");paint()}else if(a==="son"){S.sfx=!on();save();ui("clic");paint()}else if(a==="go"){ui("clic");go(v)}else if(a==="get")claim(M.filter(x=>x[0]===v));else if(a==="all")claim(ready());else{ui("ui");t.closest(".mx-win").remove()}});
+setInterval(()=>{if(document.getElementById("vs")||document.querySelector(".pre"))return;let n=0;M.forEach(x=>{if(!done(x)&&val(x)>=x[5]){S.ms.seen[x[0]]=1;n++}});
+ if(n){save();hud();paint();pop("¡MISIÓN COMPLETADA!","Has conseguido una nueva recompensa. ¡Ve a reclamarla!");ui("ok");setTimeout(()=>ui("aviso"),350)}else badge()},1000);
+document.head.insertAdjacentHTML("beforeend",`<style>
+body.tnd #screen,body.tnd .scr .bg{background:linear-gradient(#02071c99,#02071ccc),url(assets/estadio.jpg) center/cover!important}
+.mx{position:relative;display:flex;gap:10px;padding:110px 10px;color:#fff;min-height:100%;background:linear-gradient(150deg,#020617cc,#0b2a8acc),url(assets/navidad/arbol/fondo.jpg) center/cover}
+.mx-snow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(2px 2px at 20% 30%,#fff,#0000),radial-gradient(3px 3px at 70% 60%,#fffa,#0000),radial-gradient(2px 2px at 45% 85%,#fff,#0000);background-size:180px 220px;animation:mxs 9s linear infinite}@keyframes mxs{to{background-position:30px 220px}}
+.mx nav,.mx section{position:relative;display:flex;flex-direction:column;gap:7px}.mx section{flex:1;min-width:0}
+.mx button{border:1px solid #2b6dff;border-radius:9px;background:#0a1a4a;color:#fff;font-weight:800;padding:9px 12px;cursor:pointer;position:relative}.mx nav .on{background:#1166ff;box-shadow:0 0 14px #2b8cff}
+.mx .cl,.mx-win .cl{background:#ffd21f;color:#111;border:0;border-radius:9px;padding:9px 16px;font-weight:900;animation:mxg 1.4s infinite}.mx .cl:disabled{filter:grayscale(1);animation:none;opacity:.5}@keyframes mxg{50%{box-shadow:0 0 18px #ffd21f}}
+.mx h2,.mx h3,.mx p{margin:0}.mx header{padding:12px 110px 12px 14px;border:1px solid #2bb8ff;border-radius:12px;background:url(${K}regalo-gorro.png) right 12px center/auto 80% no-repeat,#07163ce6}
+.mx u{display:block;height:8px;border-radius:5px;background:#000a;overflow:hidden}.mx s{display:block;height:100%;background:#ffd21f;transition:width .6s}
+.mx article{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 12px;border:1px solid #1d4fc4;border-radius:11px;background:#07163ce6}.mx article.ok{border-color:#35e07a;background:#0b3d2ee6}.mx article>div:first-child{flex:1;min-width:150px}.mx .pg{width:110px;text-align:right}
+.mx article span,.mx-win span{display:flex;align-items:center;gap:6px;min-width:110px}.mx span img,.mx-win img{width:34px;height:34px;object-fit:contain}.mx small,.mx-win small{display:block;font-size:10px;font-weight:500}
+.mx-n,.mx nav i{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:#e11d2e;color:#fff;font:800 12px/18px sans-serif;text-align:center;animation:mxb .5s}#dock [data-go="misiones"]{position:relative}@keyframes mxb{50%{transform:scale(1.6)}}
+.mx-pop{position:fixed;top:12px;right:12px;z-index:99000;display:flex;gap:10px;max-width:300px;padding:12px;border:2px solid #ff4155;border-radius:12px;background:#6b0714;color:#fff;animation:mxi .4s}.mx-pop img{width:44px}.mx-pop b{display:block}@keyframes mxi{from{transform:translateX(120%)}}
+.mx-win{position:fixed;inset:0;z-index:99500;display:grid;place-items:center;background:#000c;color:#fff;text-align:center}.mx-win>div{padding:22px;max-width:90vw;border:2px solid #ffd21f;border-radius:16px;background:#07163c;animation:mxb .6s}.mx-win p{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}</style>`);
+hud();
+})();

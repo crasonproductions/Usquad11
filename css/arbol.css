@@ -1,0 +1,29 @@
+.ar{position:absolute;inset:0;display:grid;grid-template-columns:1fr minmax(210px,30%);background:linear-gradient(#050a2a66,#050a2acc),url(../assets/navidad/arbol/fondo.jpg) center/cover;color:#fff}
+.ar button,.ar-ov button{cursor:pointer;font:inherit;color:#fff;background:#14215a;border:2px solid #f5c542;border-radius:8px;padding:6px 12px}
+.ar button:disabled,.ar-ov button:disabled{opacity:.4}
+.ar-tw{overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:8px}
+.ar .ar-f{position:relative;flex:none;width:min(100%,520px);background:none;border:0;padding:0}
+.ar-p{width:100%;display:block}
+.ar-f span{position:absolute;left:27%;right:22%;top:12%;display:flex;flex-direction:column;align-items:center;text-shadow:0 2px 4px #000}
+.ar-f span img{width:14%}
+.ar-f em{position:absolute;right:0;top:0;background:#050a2ae6;border-radius:8px;padding:2px 8px;font-size:12px}
+.ar-f em img{height:18px;vertical-align:middle;margin-right:4px}
+.ar-f.lock .ar-p{filter:grayscale(1) brightness(.5)}
+.ar-f.now .ar-p{filter:drop-shadow(0 0 10px #fde047)}
+.ar-f.sel span b{color:#fde047}
+.ar aside{overflow-y:auto;background:#050a2ae0;padding:14px;border-left:2px solid #f5c542}
+.ar .ar-go{background:none;border:0;padding:0}.ar-go img{width:100%}
+.ar-ov{position:fixed;inset:0;z-index:60;background:#020617e6;display:grid;place-items:center;color:#fff;text-align:center;padding:10px}
+.ar-ov>div{max-width:560px;max-height:100%;overflow:auto}
+.ar-l{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.ar-ov button.on{background:#15803d}
+.ar-ov canvas{display:block;margin:auto;max-width:100%;max-height:70vh;touch-action:none}
+/* panel del desafío del Camino: centrado y completo */
+.nv .cg-side{position:fixed!important;inset:0!important;margin:auto!important;width:min(520px,94%)!important;height:max-content!important;min-height:min(440px,94%);max-height:96%!important;z-index:60;animation:none;box-shadow:0 0 0 100vmax #020617b3}
+.nv .cg-zone.side .cg-scroll{margin-right:0}
+.ar-ov canvas,.cg-game canvas{border:2px solid #e9c25c;border-radius:14px;box-shadow:0 0 40px #000}
+.ar-ov canvas{width:min(96vw,100vh);max-height:none;height:auto}
+.ar .ar-five{z-index:60;position:fixed}.ar .ar-five .sl,.ar .ar-five .gt-xi button{background:none;border:0;padding:0}
+
+/* estas cartas ya traen el GRL en la imagen */
+.card[data-p^="mkt:"] .g,.card[data-x^="mkt:"] .g{display:none}

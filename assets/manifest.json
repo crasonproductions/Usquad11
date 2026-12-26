@@ -1,0 +1,592 @@
+[
+  {
+    "key": "MBI",
+    "file": "assets/hero.webp",
+    "bytes": 74416
+  },
+  {
+    "key": "tienda:best",
+    "file": "assets/tienda-best.jpg",
+    "bytes": 117363
+  },
+  {
+    "key": "tienda:adams",
+    "file": "assets/tienda-adams.jpg",
+    "bytes": 101374
+  },
+  {
+    "key": "tienda:casillas",
+    "file": "assets/tienda-casillas.jpg",
+    "bytes": 86777
+  },
+  {
+    "key": "pele",
+    "file": "assets/pele.jpg",
+    "bytes": 500533
+  },
+  {
+    "key": "garrincha",
+    "file": "assets/garrincha.webp",
+    "bytes": 423582
+  },
+  {
+    "key": "johan-cruyff",
+    "file": "assets/johan-cruyff.jpg",
+    "bytes": 511304
+  },
+  {
+    "key": "michel-platini",
+    "file": "assets/michel-platini.jpg",
+    "bytes": 493728
+  },
+  {
+    "key": "franz-beckenbauer",
+    "file": "assets/franz-beckenbauer.jpg",
+    "bytes": 465317
+  },
+  {
+    "key": "alfredo-di-stefano",
+    "file": "assets/alfredo-di-stefano.jpg",
+    "bytes": 566772
+  },
+  {
+    "key": "francesco-totti",
+    "file": "assets/francesco-totti.webp",
+    "bytes": 93072
+  },
+  {
+    "key": "sergio-ramos",
+    "file": "assets/sergio-ramos.webp",
+    "bytes": 81484
+  },
+  {
+    "key": "gabriel-batistuta",
+    "file": "assets/gabriel-batistuta.webp",
+    "bytes": 86436
+  },
+  {
+    "key": "bebeto",
+    "file": "assets/bebeto.webp",
+    "bytes": 67894
+  },
+  {
+    "key": "philipp-lahm",
+    "file": "assets/philipp-lahm.webp",
+    "bytes": 84396
+  },
+  {
+    "key": "petr-cech",
+    "file": "assets/petr-cech.webp",
+    "bytes": 105492
+  },
+  {
+    "key": "gianluigi-buffon",
+    "file": "assets/gianluigi-buffon.webp",
+    "bytes": 86260
+  },
+  {
+    "key": "n_goats|Pelé",
+    "file": "assets/n-goats-pele.jpg",
+    "bytes": 101715
+  },
+  {
+    "key": "n_goats|Johan Cruyff",
+    "file": "assets/n-goats-johan-cruyff.jpg",
+    "bytes": 103541
+  },
+  {
+    "key": "n_goats|Diego Maradona",
+    "file": "assets/n-goats-diego-maradona.jpg",
+    "bytes": 101230
+  },
+  {
+    "key": "n_goats|Neymar Jr.",
+    "file": "assets/n-goats-neymar-jr.jpg",
+    "bytes": 88978
+  },
+  {
+    "key": "n_goats|Lionel Messi",
+    "file": "assets/n-goats-lionel-messi.jpg",
+    "bytes": 83697
+  },
+  {
+    "key": "n_goats|Cristiano Ronaldo",
+    "file": "assets/n-goats-cristiano-ronaldo.jpg",
+    "bytes": 84659
+  },
+  {
+    "key": "n_elite|Romário",
+    "file": "assets/n-elite-romario.jpg",
+    "bytes": 68667
+  },
+  {
+    "key": "n_elite|Karl-Heinz Rummenigge",
+    "file": "assets/n-elite-karl-heinz-rummenigge.jpg",
+    "bytes": 67929
+  },
+  {
+    "key": "n_elite|Alessandro Nesta",
+    "file": "assets/n-elite-alessandro-nesta.jpg",
+    "bytes": 88587
+  },
+  {
+    "key": "n_estrellas|Khvicha Kvaratskhelia",
+    "file": "assets/n-estrellas-khvicha-kvaratskhelia.jpg",
+    "bytes": 88590
+  },
+  {
+    "key": "n_estrellas|Jude Bellingham",
+    "file": "assets/n-estrellas-jude-bellingham.jpg",
+    "bytes": 77751
+  },
+  {
+    "key": "n_estrellas|Pau Cubarsí",
+    "file": "assets/n-estrellas-pau-cubarsi.jpg",
+    "bytes": 88852
+  },
+  {
+    "key": "n_estrellas|Lamine Yamal",
+    "file": "assets/n-estrellas-lamine-yamal.jpg",
+    "bytes": 90542
+  },
+  {
+    "key": "n_estrellas|Kylian Mbappé",
+    "file": "assets/n-estrellas-kylian-mbappe.jpg",
+    "bytes": 81796
+  },
+  {
+    "key": "n_estrellas|Erling Haaland",
+    "file": "assets/n-estrellas-erling-haaland.jpg",
+    "bytes": 77830
+  },
+  {
+    "key": "bundle|Harry Kane",
+    "file": "assets/bundle-harry-kane.jpg",
+    "bytes": 98662
+  },
+  {
+    "key": "n_medio|Pavel Nedvěd",
+    "file": "assets/n-medio-pavel-nedved.jpg",
+    "bytes": 113858
+  },
+  {
+    "key": "n_medio|Luka Modrić",
+    "file": "assets/n-medio-luka-modric.jpg",
+    "bytes": 80320
+  },
+  {
+    "key": "bundle|Robin van Persie",
+    "file": "assets/bundle-robin-van-persie.jpg",
+    "bytes": 109085
+  },
+  {
+    "key": "n_medio|Ronaldinho",
+    "file": "assets/n-medio-ronaldinho.jpg",
+    "bytes": 87336
+  },
+  {
+    "key": "bundle|Ronaldinho",
+    "file": "assets/bundle-ronaldinho.jpg",
+    "bytes": 87336
+  },
+  {
+    "key": "n_tiki|Anthony Gordon",
+    "file": "assets/n-tiki-anthony-gordon.jpg",
+    "bytes": 93595
+  },
+  {
+    "key": "n_tiki|Neymar Jr.",
+    "file": "assets/n-tiki-neymar-jr.jpg",
+    "bytes": 110877
+  },
+  {
+    "key": "n_golden|Mesut Özil",
+    "file": "assets/n-golden-mesut-ozil.jpg",
+    "bytes": 106770
+  },
+  {
+    "key": "n_regalo|Andrea Pirlo",
+    "file": "assets/n-regalo-andrea-pirlo.jpg",
+    "bytes": 84132
+  },
+  {
+    "key": "n_regalo|Adriano",
+    "file": "assets/n-regalo-adriano.jpg",
+    "bytes": 100334
+  },
+  {
+    "key": "n_regalo|David Seaman",
+    "file": "assets/n-regalo-david-seaman.jpg",
+    "bytes": 102969
+  },
+  {
+    "key": "n_regalo|Rio Ferdinand",
+    "file": "assets/n-regalo-rio-ferdinand.jpg",
+    "bytes": 101970
+  },
+  {
+    "key": "o",
+    "file": "assets/o.jpg",
+    "bytes": 71984
+  },
+  {
+    "key": "n_barca|Carles Puyol",
+    "file": "assets/n-barca-carles-puyol.jpg",
+    "bytes": 104246
+  },
+  {
+    "key": "n_barca|Deco",
+    "file": "assets/n-barca-deco.jpg",
+    "bytes": 71916
+  },
+  {
+    "key": "n_golden|Mehmet Scholl",
+    "file": "assets/n-golden-mehmet-scholl.jpg",
+    "bytes": 104726
+  },
+  {
+    "key": "n_golden|Adel Taarabt",
+    "file": "assets/n-golden-adel-taarabt.jpg",
+    "bytes": 107441
+  },
+  {
+    "key": "n_golden|Takashi Usami",
+    "file": "assets/n-golden-takashi-usami.jpg",
+    "bytes": 106561
+  },
+  {
+    "key": "n_leyendas|Ronaldo Nazário",
+    "file": "assets/n-leyendas-ronaldo-nazario.jpg",
+    "bytes": 86236
+  },
+  {
+    "key": null,
+    "file": "assets/image-053.jpg",
+    "bytes": 97891
+  },
+  {
+    "key": "n_tiki|Víctor Valdés",
+    "file": "assets/n-tiki-victor-valdes.jpg",
+    "bytes": 104649
+  },
+  {
+    "key": "n_tiki|Fermín López",
+    "file": "assets/n-tiki-fermin-lopez.jpg",
+    "bytes": 90064
+  },
+  {
+    "key": "n_medio|Rivaldo",
+    "file": "assets/n-medio-rivaldo.jpg",
+    "bytes": 84509
+  },
+  {
+    "key": "bundle|Rivaldo",
+    "file": "assets/bundle-rivaldo.jpg",
+    "bytes": 84509
+  },
+  {
+    "key": "n_medio|Paulo Dybala",
+    "file": "assets/n-medio-paulo-dybala.jpg",
+    "bytes": 91180
+  },
+  {
+    "key": "bundle|Paulo Dybala",
+    "file": "assets/bundle-paulo-dybala.jpg",
+    "bytes": 91180
+  },
+  {
+    "key": "n_medio|Marquinhos",
+    "file": "assets/n-medio-marquinhos.jpg",
+    "bytes": 90935
+  },
+  {
+    "key": "bundle|Marquinhos",
+    "file": "assets/bundle-marquinhos.jpg",
+    "bytes": 90935
+  },
+  {
+    "key": "n_medio|Gabriel Jesus",
+    "file": "assets/n-medio-gabriel-jesus.jpg",
+    "bytes": 75127
+  },
+  {
+    "key": "bundle|Gabriel Jesus",
+    "file": "assets/bundle-gabriel-jesus.jpg",
+    "bytes": 75127
+  },
+  {
+    "key": "n_medio|Virgil van Dijk",
+    "file": "assets/n-medio-virgil-van-dijk.jpg",
+    "bytes": 70906
+  },
+  {
+    "key": "bundle|Virgil van Dijk",
+    "file": "assets/bundle-virgil-van-dijk.jpg",
+    "bytes": 70906
+  },
+  {
+    "key": "n_medio|Julio Enciso",
+    "file": "assets/n-medio-julio-enciso.jpg",
+    "bytes": 69611
+  },
+  {
+    "key": "bundle|Julio Enciso",
+    "file": "assets/bundle-julio-enciso.jpg",
+    "bytes": 69611
+  },
+  {
+    "key": "n_medio|Lothar Matthäus",
+    "file": "assets/n-medio-lothar-matthaus.jpg",
+    "bytes": 91489
+  },
+  {
+    "key": "Joe Hart",
+    "file": "assets/joe-hart.jpg",
+    "bytes": 175936
+  },
+  {
+    "key": "Edin Džeko",
+    "file": "assets/edin-dzeko.jpg",
+    "bytes": 182393
+  },
+  {
+    "key": "Thierry Henry",
+    "file": "assets/thierry-henry.jpg",
+    "bytes": 135745
+  },
+  {
+    "key": "Sergio Agüero",
+    "file": "assets/sergio-aguero.jpg",
+    "bytes": 143762
+  },
+  {
+    "key": "Robert Pirès",
+    "file": "assets/robert-pires.jpg",
+    "bytes": 168204
+  },
+  {
+    "key": "Patrick Vieira",
+    "file": "assets/patrick-vieira.jpg",
+    "bytes": 164876
+  },
+  {
+    "key": "Philippe Coutinho",
+    "file": "assets/philippe-coutinho.jpg",
+    "bytes": 134354
+  },
+  {
+    "key": "Wayne Rooney",
+    "file": "assets/wayne-rooney.jpg",
+    "bytes": 125558
+  },
+  {
+    "key": "Arjen Robben",
+    "file": "assets/arjen-robben.jpg",
+    "bytes": 134096
+  },
+  {
+    "key": "Roy Keane",
+    "file": "assets/roy-keane.jpg",
+    "bytes": 158610
+  },
+  {
+    "key": "David Silva",
+    "file": "assets/david-silva.jpg",
+    "bytes": 171907
+  },
+  {
+    "key": "David Beckham",
+    "file": "assets/david-beckham.jpg",
+    "bytes": 152098
+  },
+  {
+    "key": "Vinícius Jr.",
+    "file": "assets/vinicius-jr.jpg",
+    "bytes": 113722
+  },
+  {
+    "key": "Thibaut Courtois",
+    "file": "assets/thibaut-courtois.jpg",
+    "bytes": 104279
+  },
+  {
+    "key": "Gareth Bale",
+    "file": "assets/gareth-bale.jpg",
+    "bytes": 148466
+  },
+  {
+    "key": "Lionel Messi",
+    "file": "assets/lionel-messi.jpg",
+    "bytes": 180438
+  },
+  {
+    "key": "Kylian Mbappé",
+    "file": "assets/kylian-mbappe.jpg",
+    "bytes": 172155
+  },
+  {
+    "key": "Neymar Jr.",
+    "file": "assets/neymar-jr.jpg",
+    "bytes": 179132
+  },
+  {
+    "key": "Gianluigi Buffon",
+    "file": "assets/gianluigi-buffon-02.jpg",
+    "bytes": 107908
+  },
+  {
+    "key": "Petr Čech",
+    "file": "assets/petr-cech-02.jpg",
+    "bytes": 125400
+  },
+  {
+    "key": "Philipp Lahm",
+    "file": "assets/philipp-lahm-02.jpg",
+    "bytes": 107598
+  },
+  {
+    "key": "Bebeto",
+    "file": "assets/bebeto-02.jpg",
+    "bytes": 90419
+  },
+  {
+    "key": "Gabriel Batistuta",
+    "file": "assets/gabriel-batistuta-02.jpg",
+    "bytes": 107381
+  },
+  {
+    "key": "Sergio Ramos",
+    "file": "assets/sergio-ramos-02.jpg",
+    "bytes": 107693
+  },
+  {
+    "key": "Francesco Totti",
+    "file": "assets/francesco-totti-02.jpg",
+    "bytes": 113160
+  },
+  {
+    "key": "federico-dimarco",
+    "file": "assets/dimarco.jpeg",
+    "bytes": 260368
+  },
+  {
+    "key": "maghnes-akliouche",
+    "file": "assets/akliouche.jpeg",
+    "bytes": 252307
+  },
+  {
+    "key": "florian-wirtz",
+    "file": "assets/wirtz.jpeg",
+    "bytes": 252681
+  },
+  {
+    "key": "sergio-busquets",
+    "file": "assets/busquets.jpeg",
+    "bytes": 232333
+  },
+  {
+    "key": "manuel-neuer",
+    "file": "assets/neuer.jpeg",
+    "bytes": 256052
+  },
+  {
+    "key": "zlatan-ibrahimovic",
+    "file": "assets/zlatan.jpeg",
+    "bytes": 247110
+  },
+  {
+    "key": "dennis-bergkamp",
+    "file": "assets/bergkamp.jpeg",
+    "bytes": 219571
+  },
+  {
+    "key": "lothar-matthaus",
+    "file": "assets/matthaus.jpeg",
+    "bytes": 205866
+  },
+  {
+    "key": "javier-zanetti",
+    "file": "assets/zanetti.jpeg",
+    "bytes": 208242
+  },
+  {
+    "key": "gennaro-gattuso",
+    "file": "assets/gattuso.jpeg",
+    "bytes": 214452
+  },
+  {
+    "key": "rui-costa",
+    "file": "assets/rui-costa.jpeg",
+    "bytes": 206042
+  },
+  {
+    "key": "paolo-maldini",
+    "file": "assets/maldini.jpeg",
+    "bytes": 216691
+  },
+  {
+    "key": "lilian-thuram",
+    "file": "assets/lilian-thuram-efhub.png",
+    "bytes": 484430
+  },
+  {
+    "key": "xavi",
+    "file": "assets/xavi-efhub.png",
+    "bytes": 474334
+  },
+  {
+    "key": "ruud-gullit",
+    "file": "assets/ruud-gullit-efhub.png",
+    "bytes": 465493
+  },
+  {
+    "key": "kaka",
+    "file": "assets/kaka-efhub.png",
+    "bytes": 508613
+  },
+  {
+    "key": "andriy-shevchenko",
+    "file": "assets/andriy-shevchenko-efhub.png",
+    "bytes": 506235
+  },
+  {
+    "key": "giuseppe-bergomi",
+    "file": "assets/giuseppe-bergomi-efhub.png",
+    "bytes": 468185
+  },
+  {
+    "key": "riccardo-ferri",
+    "file": "assets/riccardo-ferri-efhub.png",
+    "bytes": 390027
+  },
+  {
+    "key": "christian-vieri",
+    "file": "assets/christian-vieri-efhub.png",
+    "bytes": 459726
+  },
+  {
+    "key": "roberto-carlos",
+    "file": "assets/roberto-carlos-efhub.png",
+    "bytes": 497718
+  },
+  {
+    "key": "pepe",
+    "file": "assets/pepe-efhub.png",
+    "bytes": 387264
+  },
+  {
+    "key": "xabi-alonso",
+    "file": "assets/xabi-alonso-efhub.png",
+    "bytes": 504074
+  },
+  {
+    "key": "raul",
+    "file": "assets/raul-efhub.png",
+    "bytes": 454008
+  },
+  {
+    "key": "guti",
+    "file": "assets/guti-efhub.png",
+    "bytes": 515145
+  }
+]

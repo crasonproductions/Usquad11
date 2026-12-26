@@ -1,0 +1,46 @@
+/* Ajustes para celular (Android). PC no cambia. */
+.cg-verp{display:none}
+.u11-movil .nv-r1{padding-top:4px;padding-bottom:4px}
+.u11-movil .nv-chip{padding:2px 8px 2px 5px;font-size:13px}
+.u11-movil .nv-tabs{padding:0 8px 5px;gap:4px}
+.u11-movil .nv-tab{padding:5px 8px;font-size:14px}
+.u11-movil .nv-tab b{font-size:14px}
+/* pueblo libre: solo leyenda chica y progreso */
+.u11-movil .nv-pueblo.m-vil{grid-template-columns:1fr 250px}
+.u11-movil .m-vil>.nv-mp,.u11-movil .m-vil>.nv-md{display:none}
+.u11-movil .m-vil>.nv-leg{grid-column:2}
+.u11-movil .nv-pueblo.m-mis{grid-template-columns:1fr 1fr}
+.u11-movil .m-mis>.nv-leg{display:none}
+/* camino: el mapa queda libre y los premios se abren con un botón */
+.u11-movil .cg-verp{display:block;cursor:pointer;color:#fff;font-weight:800}
+.u11-movil .cg-chr{display:none}
+.u11-movil .cg-next{display:none}
+.u11-movil .cg-draft{min-width:120px;zoom:.75}
+.u11-movil .premios .cg-chr{display:flex;position:absolute;left:0;right:0;bottom:56px;padding:10px;background:#050a24ee;border-radius:12px}
+.u11-movil .premios .cg-chr figure{height:150px}
+.u11-movil .nvx-v{display:none}
+.u11-movil .nvx-hide .nv-pueblo{display:grid}
+/* cartas de imagen completa (River, Boca, Navideña): sin recorte */
+.card.full{height:auto!important;clip-path:none!important;overflow:visible;padding:0!important;border:0!important;box-shadow:none!important;border-radius:.3em}
+.card.full>img{position:static!important;display:block;width:100%!important;height:auto!important;object-fit:contain!important;clip-path:none!important}
+.card.full .fg{top:.25em;left:auto;right:.25em}
+.card.full img[src^="img/nav3/"]+.fg{display:none}
+.card.full .fg{left:.2em!important;right:auto!important;top:.1em!important;font-size:1.05em!important}
+.dia{position:absolute;inset:0;overflow:auto;padding:80px 10px 130px;text-align:center;color:#fff;background:linear-gradient(#000,#05210d)}
+.dia h2{margin:0 0 8px;color:#39ff6a}
+.dia-img{position:relative;max-width:min(1200px,125vh);margin:auto}.dia-img>img{display:block;width:100%;border:2px solid #39ff6a;border-radius:12px}
+.dia-c{position:absolute;width:12.3%;height:29%;border:0;border-radius:8px;background:transparent;color:#fff;cursor:pointer;font-size:clamp(14px,3vw,34px)}
+.dia-c.hoy{border:3px solid #39ff6a;box-shadow:0 0 18px #39ff6a,inset 0 0 14px #39ff6a}
+.dia-c.ok{background:#000a}.dia-c.ok b{color:#39ff6a;font-size:2em}
+.dia-c.lock{background:#0006}.dia-c i{position:absolute;right:4px;top:18%;font-style:normal;font-size:.6em}
+.dia-go{margin-top:12px;padding:12px 22px;border:0;border-radius:10px;background:#39ff6a;color:#03140a;font-size:20px;cursor:pointer}
+.ib.dib{width:auto;padding:0 8px;font:700 11px Barlow,sans-serif;line-height:1.1;white-space:pre;border-color:#39ff6a}
+@media(max-width:700px){.ib.dib{font-size:0}.ib.dib::first-line{font-size:18px}}
+.d3 .bn.orobn{display:block;width:100%!important;max-width:none!important;height:auto!important;min-height:0;aspect-ratio:2154/350;flex:none;padding:0}
+.d3 .bn.orobn>img{display:block;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover}
+.orobn span{position:absolute;left:41.6%;top:7%;background:#000c;color:#ffd75e;padding:6px 16px;border-radius:20px;font-weight:800;font-size:clamp(11px,1.3vw,20px)}
+
+/* inicio en celular: títulos de los carteles sin cortarse */
+.u11-movil .rcol .ban{padding:8px 14px}
+.u11-movil .rcol .ban h3{font-size:24px;margin:2px 0}
+.u11-movil .rcol .ban p{margin:2px 0;font-size:13px}

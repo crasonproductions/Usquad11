@@ -1,0 +1,50 @@
+/* Perfil y escudo del club */
+(()=>{
+const DEF={n:"Mi Club",f:0,a:"#1456d9",b:"#050505",c:"#ffd21f",p:1,s:"★",i:"MC"};
+const C=()=>Object.assign({},DEF,S.club);
+const F=["M8 8H92V55Q90 92 50 116Q10 92 8 55Z","M50 12a48 48 0 1 1 0 96a48 48 0 1 1 0-96Z","M14 6H86L96 28L84 92L50 116L16 92L4 28Z","M6 6L50 18L94 6L84 74L50 116L16 74Z","M8 20Q30 2 50 14Q70 2 92 20V66Q82 100 50 116Q18 100 8 66Z"];
+window.escudo=(w=60,c=C())=>{const id="e"+Math.random().toString(36).slice(2),t=s=>String(s).replace(/[<>&"]/g,"");
+ const pat=["",[18,44,70].map(x=>`<rect x="${x}" width="13" height="120" fill="${c.b}"/>`).join(""),`<path d="M0 90L90 0h30L20 120H0Z" fill="${c.b}"/>`,`<rect x="50" width="50" height="120" fill="${c.b}"/>`][c.p];
+ return`<svg width="${w}" viewBox="-6 -4 112 130"><clipPath id="${id}"><path d="${F[c.f]}"/></clipPath><g clip-path="url(#${id})"><rect width="100" height="122" fill="${c.a}"/>${pat}</g><path d="${F[c.f]}" fill="none" stroke="${c.c}" stroke-width="5"/><text x="50" y="45" font-size="28" text-anchor="middle" fill="${c.c}">${t(c.s)}</text><text x="50" y="84" font-size="28" font-weight="900" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="3" paint-order="stroke">${t(c.i)}</text></svg>`};
+const KDEF={m:"#7c3aed",s:"#f5c542",pat:"band",sh:"#1e1b4b",so:"#7c3aed",gk:"#a3e635"};
+const PATS=window.PATS=[["solid","Lisa"],["band","Franja central"],["vert","Rayas"],["hoops","Aros"],["half","Mitades"],["sash","Banda cruzada"]];
+function camiseta(k){if(/^us[345]$/.test(k.pat))return`<img src="img/tut/${k.pat}.webp" alt="Camiseta" style="width:min(340px,90%);border-radius:10px">`;const T="M35 8L12 18L2 45L18 52L24 40V100H76V40L82 52L98 45L88 18L65 8Q50 20 35 8Z",id="k"+Math.random().toString(36).slice(2),r=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${k.s}"/>`;
+ const d={solid:"",band:r(41,0,18,100),vert:[18,34,50,66,82].map(x=>r(x,0,8,100)).join(""),hoops:[22,42,62,82].map(y=>r(0,y,100,10)).join(""),half:r(50,0,50,100),sash:`<path d="M10 10H34L90 100H66Z" fill="${k.s}"/>`,us3:[0,22,44,66,88].map(y=>`<path d="M0 ${y+30}L100 ${y-20}L70 ${y+8}Z" fill="${k.s}"/>`).join(""),us4:[...Array(18)].map((_,i)=>`<ellipse cx="${(i*37)%100}" cy="${(i*23)%105}" rx="11" ry="5" fill="${k.s}" opacity=".65"/>`).join(""),us5:[...Array(8)].map((_,i)=>`<circle cx="${(i*41)%100}" cy="${(i*29)%105}" r="15" fill="${k.s}" opacity=".75"/>`).join("")}[k.pat];
+ const media=x=>`<rect x="${x}" y="140" width="14" height="34" rx="4" fill="${k.so}"/>`;
+ return`<svg width="150" viewBox="0 0 100 180"><clipPath id="${id}"><path d="${T}"/></clipPath><g clip-path="url(#${id})"><rect width="100" height="110" fill="${k.m}"/>${d}</g><path d="${T}" fill="none" stroke="#fff" stroke-width="2"/><path d="M24 103H76L80 137H54L50 120L46 137H20Z" fill="${k.sh}" stroke="#fff" stroke-width="1.5"/>${media(26)}${media(60)}</svg>`}
+const open=()=>{document.getElementById("pf")?.remove();const c=C(),kt=Object.assign({},KDEF,S.kit),o=document.createElement("div");o.id="pf";
+ const riv=Object.entries(S.riv||{}).filter(([k])=>k[0]!=="_"),sum=k=>riv.reduce((a,[,r])=>a+(r[k]||0),0),gf=riv.reduce((a,[,r])=>a+(r.h||[]).reduce((s,h)=>s+(h.a||0),0),0);
+ const opt=(k,l)=>`<select data-k="${k}">${l.map((x,i)=>{const v=typeof c[k]==="number"?i:x;return`<option value="${v}" ${v===c[k]?"selected":""}>${x}</option>`}).join("")}</select>`;
+ o.innerHTML=`<button data-x>✕</button><div class="w">
+ <header><div class="pfav">${S.foto?`<img src="${S.foto}" alt="Foto de perfil">`:escudo(130)}</div><div><h2></h2><p><span id="cn"></span> | Nivel ${S.level||1}</p><p>⚽ Goles (últimos partidos) ${gf}</p>${riv.map(([k,r])=>`<p>🛡️ ${({atk:"Ataque Enfrentado",ia:"VS IA",calle:"Fútbol Callejero"})[k]}: División ${r.d} (${r.p} pts)</p>`).join("")}</div></header>
+ <section class="row"><label>👤 Tu nombre <input id="un" maxlength="14"></label><label>📷 Foto de perfil <input type="file" accept="image/*" id="ff"></label></section>
+ <section class="mid"><h3>🛡️ Editar mi club</h3><div id="pv">${escudo(170)}</div>${S.foto?"<button data-sf>✎ Quitar foto</button>":""}</section>
+ <section><label>🛡️ Nombre del club <input data-k="n" maxlength="14"></label><label># Iniciales o número <input data-k="i" maxlength="3"></label></section>
+ <section class="duo"><div><label>👕 Forma ${opt("f",["Clásico","Redondo","Moderno","Puntiagudo","Europeo"])}</label><label>🎨 Diseño ${opt("p",["Liso","Rayas","Franja","Mitades"])}</label><label>★ Símbolo ${opt("s",["★","★★★","♛","⚽","⚡","🦁",""])}</label></div>
+ <div><h4>Colores</h4>${["a","b","c"].map((k,i)=>`<label>${["Principal","Secundario","Detalle"][i]} <input type="color" data-k="${k}" value="${c[k]}"></label>`).join("")}</div></section>
+ <section id="kit" class="duo"><div class="mid"><h3>👕 Camiseta del club</h3><div id="kv">${camiseta(kt)}</div></div><div><label>Diseño <select data-kk="pat">${PATS.filter(x=>!/^us/.test(x[0])).map(([v,l])=>`<option value="${v}" ${v===kt.pat?"selected":""}>${l}</option>`).join("")}<option value="esp" ${/^us/.test(kt.pat)?"selected":""}>Camisetas Especiales</option></select></label><label id="esp" ${/^us/.test(kt.pat)?"":"hidden"}>Especial <select data-kk="pat">${PATS.filter(x=>/^us/.test(x[0])).map(([v,l])=>`<option value="${v}" ${v===kt.pat?"selected":""}>${l}</option>`).join("")}</select></label>${[["m","Color principal"],["s","Color del diseño"],["sh","Pantalón"],["so","Medias"],["gk","Arquero"]].map(([k,l])=>`<label>${l} <input type="color" data-kk="${k}" value="${kt[k]}"></label>`).join("")}</div></section>
+ <button data-g>✓ Guardar club</button></div>`;
+ document.body.appendChild(o);const $=s=>o.querySelector(s),d={...c};
+ $("h2").textContent=S.name||"Jugador";$("#cn").textContent=c.n;$("#un").value=S.name||"";$('[data-k="n"]').value=c.n;$('[data-k="i"]').value=c.i;
+ o.oninput=e=>{const q=e.target.dataset.kk;if(q){let v=e.target.value;if(q==="pat"){const box=o.querySelector("#esp"),es=box.querySelector("select");if(v==="esp"){box.hidden=false;v=es.value;if(!v){toast("Todavía no ganaste camisetas especiales");return}}else if(e.target!==es)box.hidden=true}kt[q]=v;$("#kv").innerHTML=camiseta(kt);return}const k=e.target.dataset.k;if(!k)return;d[k]=typeof DEF[k]==="number"?+e.target.value:e.target.value;$("#pv").innerHTML=escudo(150,d)};
+ $("#ff").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const v=document.createElement("canvas");v.width=v.height=220;const s=Math.min(im.width,im.height);v.getContext("2d").drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,220,220);S.foto=v.toDataURL("image/jpeg",.85);URL.revokeObjectURL(im.src);save();open()};im.src=URL.createObjectURL(f)};
+ o.onclick=e=>{const t=e.target;if(t.matches("[data-x]"))o.remove();else if(t.matches("[data-sf]")){delete S.foto;save();open()}else if(t.matches("[data-g]")){S.club=d;S.kit=Object.assign({},S.kit,kt);S.name=$("#un").value.trim()||S.name;save();btn();open()}}};
+const btn=()=>{if(typeof hud==="function")hud()};
+const eq=GO.equipo;GO.equipo=()=>eq().replace('<div class="fm">','<button class="go alt d" data-kit>👕 Camiseta del club</button><div class="fm">');
+document.addEventListener("click",e=>{if(e.target.closest("[data-kit]")){open();document.getElementById("kit").scrollIntoView()}});
+document.addEventListener("click",e=>{if(e.target.closest(".pbn-av")){e.stopPropagation();e.preventDefault();open()}},true);
+addEventListener("load",btn);
+document.head.insertAdjacentHTML("beforeend",`<style>.pbn-av{width:58px!important;height:58px!important;min-width:58px;overflow:hidden;display:flex!important;align-items:center;justify-content:center;border-radius:50%}.pbn-av img{width:100%;height:100%;object-fit:cover}
+#pf{position:fixed;inset:0;z-index:900;overflow:auto;background:url(img/club-bg.jpg) center/cover;color:#fff;padding:16px}#pf .w{max-width:1100px;margin:auto}
+#pf header{display:flex;gap:28px;align-items:center;padding:0 30px}#pf .pfav{flex:none}#pf .pfav img{display:block;width:170px;height:170px;border-radius:50%;object-fit:cover;border:4px solid #ffd21f;box-shadow:0 0 24px #1668ff}#pf h2{font-size:34px;margin:0}#pf header p{margin:4px 0}
+#pf section{margin:8px 0;padding:8px 20px;border:1px solid #1f8bff;border-radius:12px;background:#04102ee0;box-shadow:0 0 14px #1668ff55}
+#pf .row,#pf .duo{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}#pf .duo>div{flex:1;min-width:240px}#pf .mid{text-align:center}#pf h3,#pf h4{margin:4px}
+#pf label{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:6px 0;font-weight:700}#pf input:not([type]),#pf input[maxlength],#pf select{flex:0 1 62%;padding:7px 12px;border-radius:9px;border:1px solid #2b5cb8;background:#07163c;color:#fff}
+#pf input[type=color]{width:62%;height:28px;border:0;background:none;cursor:pointer}
+#pf button{border:0;border-radius:24px;padding:11px 30px;background:linear-gradient(90deg,#22e57a,#12c9c0);color:#022;font-weight:800;cursor:pointer}#pf [data-g]{display:block;margin:12px auto;font-size:18px;border-top:3px solid #ffd21f}#pf [data-x]{position:fixed;right:18px;top:18px;z-index:2;width:62px;height:62px;padding:0;border-radius:50%;font-size:30px;line-height:1;background:linear-gradient(145deg,#ff5468,#b3102b);color:#fff;border:3px solid #fff;box-shadow:0 0 22px #ff3b4ecc}#pf [data-x]:hover{transform:scale(1.1) rotate(90deg)}
+.card .ps{background:none!important;border:0!important;box-shadow:none!important;width:auto!important;height:auto!important;padding:0!important;right:auto!important;bottom:auto!important}</style>`)})();
+
+/* camisetas originales sobre los jugadores en el partido */
+(()=>{const prev=window.platCss;window.platCss=()=>{const base=new URL("img/tut/",location.href).href;
+return prev()+`<script>addEventListener("DOMContentLoaded",()=>{const old=window.shirt,I={};for(const n of["us3","us4","us5"]){I[n]=new Image();I[n].src="${base}"+n+"t.webp"}
+window.shirt=(x,y,w,h,c,c2,pat)=>{const i=I[pat];if(!i||!i.complete||!i.naturalWidth)return old(x,y,w,h,c,c2,pat);g.save();g.beginPath();g.roundRect(x,y,w,h,4);g.clip();g.imageSmoothingQuality="high";g.drawImage(i,x,y,w,h);g.restore()}})<\/script>`}})();

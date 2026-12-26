@@ -1,0 +1,46 @@
+/* Mercado de Invierno (prefijo mk-) */
+.nv-body.s-mercado{background:linear-gradient(#060c2a99,#060c2a33 45%,#060c2add),url(../assets/navidad/pueblo.jpg) 100% bottom/auto 128%}
+.mk,.mk-scroll{position:absolute;inset:0}.mk-scroll{overflow:auto;z-index:2;padding:12px 16px 40px;color:#fff}
+.mk-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1200px;margin:0 auto 14px}
+.mk-top h1{margin:0;font-size:clamp(28px,4vw,46px);color:#ffe7a3;text-shadow:0 3px 0 #7a1010,0 0 24px #f5c542aa}
+.mk-bal{margin-left:auto;font-size:32px;padding:4px 20px;border-radius:14px;background:#08113aee;border:2px solid #f5c542;box-shadow:0 0 22px #f5c54266;text-align:center}
+.mk-bal small{display:block;font-size:13px;color:#cfe6ff}
+.mk-street{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:auto;align-items:end;min-height:calc(100% - 90px)}
+.mk-wrap{height:100%}
+.mk-st{display:flex;flex-direction:column;color:#fff;transition:transform .2s,filter .2s;min-width:0}
+.mk-st:hover,.mk-st:focus-visible{transform:translateY(-8px);filter:brightness(1.18) drop-shadow(0 0 18px #ffc85c)}
+.mk-sign{align-self:center;padding:6px 14px;font-size:20px;border:2px solid #f5c542;border-radius:10px;background:linear-gradient(var(--a),#12081f);box-shadow:0 0 16px #f5c54288;margin-bottom:8px}
+.mk-roof{height:56px;background:linear-gradient(#fff 0 12px,#0000 12px),repeating-linear-gradient(90deg,var(--a) 0 26px,#f8ecd4 26px 52px);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
+.mk-lights{display:block;height:16px;background:radial-gradient(circle,#fff6c2 0 3px,#ffb83066 5px,#0000 9px) 0 0/28px 16px;animation:mktw 1.4s ease-in-out infinite alternate}
+.mk-win{display:flex;align-items:center;justify-content:center;gap:6px;height:190px;padding:8px;overflow:hidden;background:radial-gradient(#ffb347aa,#5a2a10 75%,#2a1206);border:solid #6b3f1f;border-width:0 12px}
+.mk-win img{max-width:30%;height:auto}.mk-win .mk-mini{width:31%;height:auto}
+.mk-win .mk-pack{width:42%;height:150px}.mk-win .mk-pack img{max-width:70%}
+.mk-counter{display:block;min-height:92px;padding:12px;background:repeating-linear-gradient(#8a5228 0 18px,#6b3f1f 18px 20px);border-top:10px solid #fff;border-radius:0 0 8px 8px;box-shadow:0 14px 24px #000a}
+.mk-counter b{display:block;font-size:20px;color:#ffe7a3}
+.mk-shelf{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:1100px;margin:auto;padding:0 18px 24px;border-radius:18px;background:linear-gradient(#08113ae8,#2a140ae8);border-top:12px solid var(--a)}
+.mk-shelf>.mk-lights{width:100%}
+.mk-it{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;width:250px;padding:12px;border-bottom:10px solid #8a5228;background:radial-gradient(70% 45% at 50% 30%,#ffc85c44,#0000)}
+.mk-it h3{margin:0;font-size:24px}.mk-it p{margin:0;font-size:13px;color:#cfe6ff}.mk-it small{margin-top:auto;color:#ffe7a3}
+.mk-it.out .mk-art{filter:grayscale(.8) brightness(.6)}
+.mk-art{display:grid;place-items:center;min-height:190px;width:100%}
+.mk-card{width:100%;max-width:240px;height:auto;filter:drop-shadow(0 0 16px #f5c542aa)}
+.mk-pile{display:flex;justify-content:center;align-items:center}.mk-pile img{width:80px;height:auto;margin:0 -10px;filter:drop-shadow(0 6px 6px #0009)}.mk-pile img:nth-child(2){width:110px;position:relative}
+.mk-pack{position:relative;overflow:hidden;width:120px;height:175px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border-radius:8px;border:3px solid #ffe7a3;background:linear-gradient(150deg,#c81e1e,#5b0a0a 55%,#14532d)}
+.mk-pack.p2{background:linear-gradient(150deg,#f5c542,#6d28d9 45%,#0b1650);box-shadow:0 0 28px #f5c542aa}
+.mk-pack img{width:70px;height:auto}
+.mk-pack::after{content:"";position:absolute;inset:-40%;background:linear-gradient(105deg,#0000 42%,#fff8 50%,#0000 58%);animation:mksh 3s infinite}
+.mk-wheel{width:165px;height:165px;border-radius:50%;display:grid;place-items:center;border:7px solid #f5c542;box-shadow:0 0 26px #60a5faaa;background:repeating-conic-gradient(#b42318 0 30deg,#f8ecd4 0 60deg,#14703f 0 90deg)}
+.mk-wheel img{width:80px;height:auto}
+.mk-buy,.mk-alt{padding:9px 18px;border-radius:30px 8px;font-size:19px;color:#2a1600;background:linear-gradient(#ffe79a,#e3a41f);border:2px solid #fff3c4}
+.mk-alt{color:#fff;background:#0d1b5a;border-color:#7dd3fc}.mk-buy:disabled{filter:grayscale(1);opacity:.6}
+.mk-ov{position:absolute;inset:0;z-index:30;display:flex;overflow:auto;background:#02061ad9;padding:14px}
+.mk-dlg{margin:auto;width:min(420px,100%);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;color:#fff;padding:18px;border:3px solid #f5c542;border-radius:20px;background:linear-gradient(#14235f,#3b0d14);animation:mkin .25s ease-out}
+.mk-dlg h3{margin:0;font-size:28px}.mk-dlg .mk-card{max-width:180px}
+.mk-row,.mk-ban{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.mk-ban button{color:#fff;padding:6px 10px;border-radius:8px;border:1px solid #7dd3fc}.mk-ban button.on{background:#f5c542;color:#1a1000}
+.mk .in{animation:mkin .35s ease-out}
+@keyframes mkin{from{opacity:0;transform:scale(.95) translateY(14px)}}
+@keyframes mktw{to{opacity:.5}}
+@keyframes mksh{0%,55%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+@media(max-width:800px){.mk-street{grid-template-columns:1fr 1fr;gap:10px}.mk-win{height:130px}.mk-sign{font-size:16px}.mk-it{width:min(280px,100%)}}
+@media(prefers-reduced-motion:reduce){.mk *,.mk *::after{animation:none!important}}

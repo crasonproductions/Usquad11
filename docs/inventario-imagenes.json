@@ -1,0 +1,1797 @@
+{
+ "imagenes": [
+  {
+   "origen": "207588_mohamed_salah_20260114143557.png",
+   "estado": "instalada",
+   "destino": "img/caras/mohamed-salah.png",
+   "jugador": "Mohamed Salah",
+   "ids": [
+    "estrellas:23",
+    "n_leyendas:33",
+    "n_barca:66",
+    "n_navidena:28",
+    "n_goats:139",
+    "d_nat:52",
+    "n_boca:11"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "262285.png",
+   "candidatos": [],
+   "estado": "sin nombre, no instalada",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "821.png",
+   "candidatos": [],
+   "estado": "sin nombre, no instalada",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "George best.png",
+   "estado": "ya había otra cara, se conserva la anterior",
+   "destino": "img/caras/george-best.png",
+   "jugador": "George Best",
+   "ids": [
+    "leyendas:30",
+    "tienda:best"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/tienda-best.jpg",
+    "img/caras/george-best.png"
+   ]
+  },
+  {
+   "origen": "J-cole.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/joe-cole.png",
+   "jugador": "Joe Cole",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "Olise.png",
+   "estado": "instalada",
+   "destino": "img/caras/michael-olise.png",
+   "jugador": "Michael Olise",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "P.vieira.png",
+   "estado": "instalada",
+   "destino": "img/caras/patrick-vieira.png",
+   "jugador": "Patrick Vieira",
+   "ids": [
+    "leyendas:39",
+    "d_arsenal:1"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/patrick-vieira.jpg"
+   ]
+  },
+  {
+   "origen": "Roberto_Carlos.webp",
+   "estado": "instalada",
+   "destino": "img/caras/roberto-carlos.webp",
+   "jugador": "Roberto Carlos",
+   "ids": [
+    "leyendas:17",
+    "n_hala_madrid:0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/roberto-carlos-efhub.png"
+   ]
+  },
+  {
+   "origen": "Sergio_Ag%3Fero.1.webp",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/aguero-84.png",
+   "jugador": "Sergio Agüero",
+   "ids": [
+    "elite:31",
+    "d_city:0",
+    "d_world:92"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/sergio-aguero.jpg",
+    "img/caras/aguero-84.png"
+   ]
+  },
+  {
+   "origen": "T-adams.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/tony-adams.png",
+   "jugador": "Tony Adams",
+   "ids": [
+    "tienda:adams"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/tienda-adams.jpg"
+   ]
+  },
+  {
+   "origen": "acuña.png",
+   "estado": "instalada",
+   "destino": "img/caras/marcos-acuña.png",
+   "jugador": "Marcos Acuña",
+   "ids": [
+    "n_river:24"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/marcos-acuna.png"
+   ]
+  },
+  {
+   "origen": "alexis sanches.png",
+   "estado": "instalada",
+   "destino": "img/caras/alexis-sánchez.png",
+   "jugador": "Alexis Sánchez",
+   "ids": [
+    "navidena:36",
+    "n_estrellas:63",
+    "n_goats:187",
+    "d_arsenal:20"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/alexis-sanchez.png"
+   ]
+  },
+  {
+   "origen": "ambrosini.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/ambrosini.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "arrambari.png",
+   "estado": "instalada",
+   "destino": "img/caras/mauro-arambarri.png",
+   "jugador": "Mauro Arambarri",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "ascascibar.png",
+   "estado": "instalada",
+   "destino": "img/caras/santiago-ascacíbar.png",
+   "jugador": "Santiago Ascacíbar",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "azplilicueta.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/césar-azpilicueta.png",
+   "jugador": "César Azpilicueta",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "barcola.png",
+   "estado": "instalada",
+   "destino": "img/caras/bradley-barcola.png",
+   "jugador": "Bradley Barcola",
+   "ids": [
+    "d_psg:37"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/bradley-barcola.png"
+   ]
+  },
+  {
+   "origen": "baresi.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/franco-baresi.png",
+   "jugador": "Franco Baresi",
+   "ids": [
+    "leyendas:15"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/franco-baresi.png"
+   ]
+  },
+  {
+   "origen": "barnes.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/barnes.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "beckenbauer.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/franz-beckenbauer.png",
+   "jugador": "Franz Beckenbauer",
+   "ids": [
+    "leyendas:5",
+    "n_leyendas:2"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/franz-beckenbauer.jpg"
+   ]
+  },
+  {
+   "origen": "beckham.png",
+   "estado": "instalada",
+   "destino": "img/caras/david-beckham.png",
+   "jugador": "David Beckham",
+   "ids": [
+    "d_eng:0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/david-beckham.jpg"
+   ]
+  },
+  {
+   "origen": "butrageño.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/emilio-butragueño.png",
+   "jugador": "Emilio Butragueño",
+   "ids": [
+    "leyendas:76"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/emilio-butragueño.png"
+   ]
+  },
+  {
+   "origen": "campbell.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/sol-campbell.png",
+   "jugador": "Sol Campbell",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "cantona.png",
+   "estado": "instalada",
+   "destino": "img/caras/eric-cantona.png",
+   "jugador": "Eric Cantona",
+   "ids": [
+    "elite:6"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "carvalho.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/ricardo-carvalho.png",
+   "jugador": "Ricardo Carvalho",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "casillas.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/iker-casillas.png",
+   "jugador": "Iker Casillas",
+   "ids": [
+    "leyendas:35",
+    "tienda:casillas"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/tienda-casillas.jpg",
+    "img/caras/iker-casillas.png"
+   ]
+  },
+  {
+   "origen": "cech.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/petr-čech.png",
+   "jugador": "Petr Čech",
+   "ids": [
+    "elite:23",
+    "n_elite:4",
+    "chr:cech"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/navidad/cech.jpg",
+    "assets/petr-cech-02.jpg"
+   ]
+  },
+  {
+   "origen": "charlton.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/bobby-charlton.png",
+   "jugador": "Bobby Charlton",
+   "ids": [
+    "leyendas:7"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/bobby-charlton.png"
+   ]
+  },
+  {
+   "origen": "chilavert.png",
+   "estado": "instalada",
+   "destino": "img/caras/josé-luis-chilavert.png",
+   "jugador": "José Luis Chilavert",
+   "ids": [
+    "navidena:27"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "clemence.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/ray-clemence.png",
+   "jugador": "Ray Clemence",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "cole.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/ashley-cole.png",
+   "jugador": "Ashley Cole",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "correa.png",
+   "estado": "instalada",
+   "destino": "img/caras/ángel-correa.png",
+   "jugador": "Ángel Correa",
+   "ids": [
+    "potw:correa"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/potw/correa.jpg"
+   ]
+  },
+  {
+   "origen": "costacurta.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/costacurta.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "dalglish.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/kenny-dalglish.png",
+   "jugador": "Kenny Dalglish",
+   "ids": [
+    "leyendas:31"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/kenny-dalglish.png"
+   ]
+  },
+  {
+   "origen": "daniele massaro.png",
+   "estado": "instalada",
+   "destino": "img/caras/daniele-massaro.png",
+   "jugador": "Daniele Massaro",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "demetrio.png",
+   "estado": "instalada",
+   "destino": "img/caras/demetrio-albertini.png",
+   "jugador": "Demetrio Albertini",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "desayli.png",
+   "estado": "instalada",
+   "destino": "img/caras/marcel-desailly.png",
+   "jugador": "Marcel Desailly",
+   "ids": [
+    "ultimate:23"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "di estefano.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/alfredo-di-stéfano.png",
+   "jugador": "Alfredo Di Stéfano",
+   "ids": [
+    "leyendas:1",
+    "n_leyendas:3"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/alfredo-di-stefano.jpg"
+   ]
+  },
+  {
+   "origen": "di llolo.png",
+   "estado": "instalada",
+   "destino": "img/caras/lautaro-di-lollo.png",
+   "jugador": "Lautaro Di Lollo",
+   "ids": [
+    "n_boca:22"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/lautaro-di-lollo.png"
+   ]
+  },
+  {
+   "origen": "dida.png",
+   "estado": "instalada",
+   "destino": "img/caras/dida.png",
+   "jugador": "Dida",
+   "ids": [
+    "bienvenida:0"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "drogba.png",
+   "estado": "instalada",
+   "destino": "img/caras/didier-drogba.png",
+   "jugador": "Didier Drogba",
+   "ids": [
+    "elite:10",
+    "mkt:drogba"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/navidad/mercado/carta-drogba.jpg"
+   ]
+  },
+  {
+   "origen": "ekitike.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/ekitike.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "eranio.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/eranio.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "fabregas.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/cesc-fàbregas.png",
+   "jugador": "Cesc Fàbregas",
+   "ids": [
+    "elite:38"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/cesc-fàbregas.png"
+   ]
+  },
+  {
+   "origen": "ferdinand.png",
+   "estado": "instalada",
+   "destino": "img/caras/rio-ferdinand.png",
+   "jugador": "Rio Ferdinand",
+   "ids": [
+    "ultimate:21",
+    "n_regalo:2"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/n-regalo-rio-ferdinand.jpg"
+   ]
+  },
+  {
+   "origen": "fernando hierro.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/fernando-hierro.png",
+   "jugador": "Fernando Hierro",
+   "ids": [
+    "leyendas:75"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/fernando-hierro.png"
+   ]
+  },
+  {
+   "origen": "filipo galli.png",
+   "estado": "instalada",
+   "destino": "img/caras/filippo-galli.png",
+   "jugador": "Filippo Galli",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "gattuso.png",
+   "estado": "instalada",
+   "destino": "img/caras/gennaro-gattuso.png",
+   "jugador": "Gennaro Gattuso",
+   "ids": [
+    "leyendas:89",
+    "n_ac_milan:2"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/gattuso.jpeg"
+   ]
+  },
+  {
+   "origen": "gerrard.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/steven-gerrard.png",
+   "jugador": "Steven Gerrard",
+   "ids": [
+    "leyendas:24"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/steven-gerrard.png"
+   ]
+  },
+  {
+   "origen": "giggs.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/ryan-giggs.png",
+   "jugador": "Ryan Giggs",
+   "ids": [
+    "leyendas:85"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/ryan-giggs.png"
+   ]
+  },
+  {
+   "origen": "gilardino.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/gilardino.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "gullit.png",
+   "estado": "instalada",
+   "destino": "img/caras/ruud-gullit.png",
+   "jugador": "Ruud Gullit",
+   "ids": [
+    "leyendas:40",
+    "n_ac_milan:87"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/ruud-gullit-efhub.png"
+   ]
+  },
+  {
+   "origen": "hakimi.png",
+   "estado": "instalada",
+   "destino": "img/caras/achraf-hakimi.png",
+   "jugador": "Achraf Hakimi",
+   "ids": [
+    "estrellas:21",
+    "n_leyendas:18",
+    "n_estrellas:27",
+    "n_elite:50",
+    "n_navidena:98",
+    "n_goats:68",
+    "d_city:47",
+    "d_psg:13",
+    "n_hala_madrid:47",
+    "n_boca:14",
+    "n_river:7"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/achraf-hakimi.png"
+   ]
+  },
+  {
+   "origen": "hansen.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/alan-hansen.png",
+   "jugador": "Alan Hansen",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "hazard.png",
+   "estado": "instalada",
+   "destino": "img/caras/eden-hazard.png",
+   "jugador": "Eden Hazard",
+   "ids": [
+    "elite:42"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "henry.png",
+   "estado": "instalada",
+   "destino": "img/caras/thierry-henry.png",
+   "jugador": "Thierry Henry",
+   "ids": [
+    "ultimate:10",
+    "d_arsenal:0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/thierry-henry.jpg"
+   ]
+  },
+  {
+   "origen": "hugo sanchez.png",
+   "estado": "instalada",
+   "destino": "img/caras/hugo-sánchez.png",
+   "jugador": "Hugo Sánchez",
+   "ids": [
+    "leyendas:56"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "inzaghi.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/inzaghi.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "jankulvoski.png",
+   "estado": "instalada",
+   "destino": "img/caras/marek-jankulovski.png",
+   "jugador": "Marek Jankulovski",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "kaka.png",
+   "estado": "instalada",
+   "destino": "img/caras/kaká.png",
+   "jugador": "Kaká",
+   "ids": [
+    "ultimate:12",
+    "n_ac_milan:88"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/kaka-efhub.png"
+   ]
+  },
+  {
+   "origen": "kante.png",
+   "estado": "instalada",
+   "destino": "img/caras/n-golo-kanté.png",
+   "jugador": "N'Golo Kanté",
+   "ids": [
+    "bienvenida:11",
+    "n_estrellas:17",
+    "n_elite:48",
+    "n_goats:176",
+    "n_medio:54",
+    "d_nat:64",
+    "n_ac_milan:70"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "lampard.png",
+   "estado": "instalada",
+   "destino": "img/caras/frank-lampard.png",
+   "jugador": "Frank Lampard",
+   "ids": [
+    "leyendas:25",
+    "chr:lampard"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/navidad/lampard.jpg"
+   ]
+  },
+  {
+   "origen": "lanzini.png",
+   "estado": "instalada",
+   "destino": "img/caras/manuel-lanzini.png",
+   "jugador": "Manuel Lanzini",
+   "ids": [
+    "n_river:32"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/manuel-lanzini.png"
+   ]
+  },
+  {
+   "origen": "m.oddo.png",
+   "estado": "instalada",
+   "destino": "img/caras/massimo-oddo.png",
+   "jugador": "Massimo Oddo",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "makelele.png",
+   "estado": "instalada",
+   "destino": "img/caras/claude-makélélé.png",
+   "jugador": "Claude Makélélé",
+   "ids": [
+    "leyendas:37"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "maravilla martinez.png",
+   "estado": "instalada",
+   "destino": "img/caras/adrián-martínez.png",
+   "jugador": "Adrián Martínez",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "marco simone.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/marco-simone.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "montiel.png",
+   "estado": "instalada",
+   "destino": "img/caras/gonzalo-montiel.png",
+   "jugador": "Gonzalo Montiel",
+   "ids": [
+    "n_river:18"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/gonzalo-montiel.png"
+   ]
+  },
+  {
+   "origen": "muslera.png",
+   "estado": "instalada",
+   "destino": "img/caras/fernando-muslera.png",
+   "jugador": "Fernando Muslera",
+   "ids": [
+    "n_river:16"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/fernando-muslera.png"
+   ]
+  },
+  {
+   "origen": "neal.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/neal.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "nesta.png",
+   "estado": "instalada",
+   "destino": "img/caras/alessandro-nesta.png",
+   "jugador": "Alessandro Nesta",
+   "ids": [
+    "elite:4",
+    "n_elite:2"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/n-elite-alessandro-nesta.jpg"
+   ]
+  },
+  {
+   "origen": "neuer.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/manuel-neuer.png",
+   "jugador": "Manuel Neuer",
+   "ids": [
+    "bienvenida:5",
+    "d_world:1"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/neuer.jpeg"
+   ]
+  },
+  {
+   "origen": "neville.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/neville.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "otamendi.png",
+   "estado": "instalada",
+   "destino": "img/caras/nicolás-otamendi.png",
+   "jugador": "Nicolás Otamendi",
+   "ids": [
+    "n_river:20"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/nicolas-otamendi.png"
+   ]
+  },
+  {
+   "origen": "paco gento.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/paco-gento.png",
+   "jugador": "Paco Gento",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "pannuci.png",
+   "estado": "instalada",
+   "destino": "img/caras/christian-panucci.png",
+   "jugador": "Christian Panucci",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "papin.png",
+   "estado": "instalada",
+   "destino": "img/caras/jean-pierre-papin.png",
+   "jugador": "Jean-Pierre Papin",
+   "ids": [
+    "navidena:7"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "paredes.png",
+   "estado": "instalada",
+   "destino": "img/caras/leandro-paredes.png",
+   "jugador": "Leandro Paredes",
+   "ids": [
+    "d_psg:54",
+    "n_boca:15"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/leandro-paredes.png"
+   ]
+  },
+  {
+   "origen": "pirlo.png",
+   "estado": "instalada",
+   "destino": "img/caras/andrea-pirlo.png",
+   "jugador": "Andrea Pirlo",
+   "ids": [
+    "ultimate:11",
+    "n_regalo:0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/n-regalo-andrea-pirlo.jpg"
+   ]
+  },
+  {
+   "origen": "redondo.png",
+   "estado": "instalada",
+   "destino": "img/caras/fernando-redondo.png",
+   "jugador": "Fernando Redondo",
+   "ids": [
+    "elite:3"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "rijkard.png",
+   "estado": "instalada",
+   "destino": "img/caras/frank-rijkaard.png",
+   "jugador": "Frank Rijkaard",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "roberto donadoni.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/roberto-donadoni.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "robson.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/bryan-robson.png",
+   "jugador": "Bryan Robson",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "rooney.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/wayne-rooney.png",
+   "jugador": "Wayne Rooney",
+   "ids": [
+    "ultimate:14",
+    "d_atac:0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/wayne-rooney.jpg",
+    "img/caras/wayne-rooney.png"
+   ]
+  },
+  {
+   "origen": "rossi.png",
+   "estado": "instalada, coincidencia dudosa (sin asignar)",
+   "destino": "img/caras/rossi.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": [],
+   "candidatos": [
+    "Sebastiano Rossi",
+    "Paolo Rossi"
+   ]
+  },
+  {
+   "origen": "rush.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/ian-rush.png",
+   "jugador": "Ian Rush",
+   "ids": [
+    "leyendas:83"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/ian-rush.png"
+   ]
+  },
+  {
+   "origen": "savicevic.png",
+   "estado": "instalada",
+   "destino": "img/caras/dejan-savićević.png",
+   "jugador": "Dejan Savićević",
+   "ids": [
+    "leyendas:94"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "schmeichel.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/peter-schmeichel.png",
+   "jugador": "Peter Schmeichel",
+   "ids": [
+    "leyendas:34"
+   ],
+   "imagen_actual_en_juego": [
+    "img/caras/peter-schmeichel.png"
+   ]
+  },
+  {
+   "origen": "scholes.png",
+   "estado": "instalada",
+   "destino": "img/caras/paul-scholes.png",
+   "jugador": "Paul Scholes",
+   "ids": [
+    "leyendas:86"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "seaman.png",
+   "estado": "instalada",
+   "destino": "img/caras/david-seaman.png",
+   "jugador": "David Seaman",
+   "ids": [
+    "n_regalo:3"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/n-regalo-david-seaman.jpg"
+   ]
+  },
+  {
+   "origen": "seedorf.png",
+   "estado": "instalada",
+   "destino": "img/caras/clarence-seedorf.png",
+   "jugador": "Clarence Seedorf",
+   "ids": [
+    "elite:2",
+    "mkt:seedorf"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/navidad/mercado/carta-seedorf.jpg"
+   ]
+  },
+  {
+   "origen": "sergio ramo.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/sergio-ramos.png",
+   "jugador": "Sergio Ramos",
+   "ids": [
+    "navidena:1",
+    "n_navidena:3",
+    "d_psg:15"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/sergio-ramos-02.jpg"
+   ]
+  },
+  {
+   "origen": "souness.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/souness.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "stam.png",
+   "candidatos": [],
+   "estado": "duplicada exacta",
+   "destino": "img/caras/jaap-stam.png",
+   "jugador": "Jaap Stam",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "stoichkov.png",
+   "estado": "instalada",
+   "destino": "img/caras/hristo-stoichkov.png",
+   "jugador": "Hristo Stoichkov",
+   "ids": [
+    "leyendas:29"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "szoboslai.png",
+   "estado": "instalada",
+   "destino": "img/caras/dominik-szoboszlai.png",
+   "jugador": "Dominik Szoboszlai",
+   "ids": [
+    "d_nat:28"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/comunes/dominik-szoboszlai.png"
+   ]
+  },
+  {
+   "origen": "thiago almada.png",
+   "candidatos": [],
+   "estado": "instalada, sin jugador coincidente en el juego",
+   "destino": "img/caras/thiago-almada.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "toure.png",
+   "estado": "instalada",
+   "destino": "img/caras/yaya-touré.png",
+   "jugador": "Yaya Touré",
+   "ids": [
+    "elite:40"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "van basten.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/marco-van-basten.png",
+   "jugador": "Marco van Basten",
+   "ids": [
+    "leyendas:12",
+    "chr:vanbasten"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/navidad/vanbasten.jpg",
+    "img/caras/marco-van-basten.png"
+   ]
+  },
+  {
+   "origen": "van der sar.png",
+   "estado": "instalada",
+   "destino": "img/caras/edwin-van-der-sar.png",
+   "jugador": "Edwin van der Sar",
+   "ids": [
+    "elite:22"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "van nisterloy.png",
+   "estado": "instalada",
+   "destino": "img/caras/ruud-van-nistelrooy.png",
+   "jugador": "Ruud van Nistelrooy",
+   "ids": [],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "van persie.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/robin-van-persie.png",
+   "jugador": "Robin van Persie",
+   "ids": [
+    "elite:20",
+    "bundle:vanpersie0"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/bundle-robin-van-persie.jpg",
+    "img/caras/robin-van-persie.png"
+   ]
+  },
+  {
+   "origen": "vidic.png",
+   "estado": "instalada",
+   "destino": "img/caras/nemanja-vidić.png",
+   "jugador": "Nemanja Vidić",
+   "ids": [
+    "elite:21"
+   ],
+   "imagen_actual_en_juego": []
+  },
+  {
+   "origen": "villa.png",
+   "estado": "instalada, coincidencia dudosa (sin asignar)",
+   "destino": "img/caras/villa.png",
+   "jugador": null,
+   "ids": [],
+   "imagen_actual_en_juego": [],
+   "candidatos": [
+    "Sebastián Villa",
+    "David Villa"
+   ]
+  },
+  {
+   "origen": "xabi alonso.png",
+   "estado": "instalada",
+   "destino": "img/caras/xabi-alonso.png",
+   "jugador": "Xabi Alonso",
+   "ids": [
+    "elite:9",
+    "n_hala_madrid:2"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/xabi-alonso-efhub.png"
+   ]
+  },
+  {
+   "origen": "xavi.png",
+   "estado": "duplicada exacta",
+   "destino": "img/caras/xavi.png",
+   "jugador": "Xavi",
+   "ids": [
+    "n_barca:61"
+   ],
+   "imagen_actual_en_juego": [
+    "assets/xavi-efhub.png"
+   ]
+  },
+  {
+   "origen": "zvonir.png",
+   "estado": "instalada",
+   "destino": "img/caras/zvonimir-boban.png",
+   "jugador": "Zvonimir Boban",
+   "ids": [
+    "leyendas:97"
+   ],
+   "imagen_actual_en_juego": []
+  }
+ ],
+ "cartas_fuente": {
+  "AC Milan All Time - FC26 _ SoFIFA": [
+   {
+    "sofifa": "13939725",
+    "nombre": "N. Liedholm",
+    "grl_fuente": 93,
+    "pos_fuente": "MCO",
+    "nac": "Suecia"
+   },
+   {
+    "sofifa": "14606636",
+    "nombre": "J. Altafini",
+    "grl_fuente": 92,
+    "pos_fuente": "DC",
+    "nac": "Brasil"
+   },
+   {
+    "sofifa": "13040995",
+    "nombre": "M. van Basten",
+    "grl_fuente": 95,
+    "pos_fuente": "DC",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "13948450",
+    "nombre": "G. Nordahl",
+    "grl_fuente": 94,
+    "pos_fuente": "DC",
+    "nac": "Suecia"
+   },
+   {
+    "sofifa": "13579166",
+    "nombre": "A. Shevchenko",
+    "grl_fuente": 92,
+    "pos_fuente": "DC",
+    "nac": "Ucrania"
+   },
+   {
+    "sofifa": "13169847",
+    "nombre": "G. Weah",
+    "grl_fuente": 92,
+    "pos_fuente": "DC",
+    "nac": "Liberia"
+   },
+   {
+    "sofifa": "13840625",
+    "nombre": "F. Inzaghi",
+    "grl_fuente": 91,
+    "pos_fuente": "DC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "13522859",
+    "nombre": "Kaká",
+    "grl_fuente": 93,
+    "pos_fuente": "MCO",
+    "nac": "Brasil"
+   },
+   {
+    "sofifa": "13775349",
+    "nombre": "R. Donadoni",
+    "grl_fuente": 91,
+    "pos_fuente": "MD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "13568147",
+    "nombre": "G. Rivera",
+    "grl_fuente": 94,
+    "pos_fuente": "MCO",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "13354100",
+    "nombre": "J. A. Schiaffino",
+    "grl_fuente": 94,
+    "pos_fuente": "MCO",
+    "nac": "Uruguay"
+   },
+   {
+    "sofifa": "14873466",
+    "nombre": "D. Savićević",
+    "grl_fuente": 92,
+    "pos_fuente": "MCO",
+    "nac": "Montenegro"
+   },
+   {
+    "sofifa": "13939926",
+    "nombre": "G. Gren",
+    "grl_fuente": 92,
+    "pos_fuente": "MCO",
+    "nac": "Suecia"
+   },
+   {
+    "sofifa": "12641264",
+    "nombre": "R. Gullit",
+    "grl_fuente": 94,
+    "pos_fuente": "MCO",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "14296458",
+    "nombre": "C. Seedorf",
+    "grl_fuente": 92,
+    "pos_fuente": "MC",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "14770935",
+    "nombre": "M. Andreolo",
+    "grl_fuente": 91,
+    "pos_fuente": "MCD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "13978186",
+    "nombre": "F. Rijkaard",
+    "grl_fuente": 94,
+    "pos_fuente": "MCD",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "13579833",
+    "nombre": "A. Pirlo",
+    "grl_fuente": 93,
+    "pos_fuente": "MC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "14307725",
+    "nombre": "G. Gattuso",
+    "grl_fuente": 91,
+    "pos_fuente": "MCD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "12479383",
+    "nombre": "P. Maldini",
+    "grl_fuente": 95,
+    "pos_fuente": "LI",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "13829262",
+    "nombre": "K. Schnellinger",
+    "grl_fuente": 92,
+    "pos_fuente": "LI",
+    "nac": "Alemania"
+   },
+   {
+    "sofifa": "13354131",
+    "nombre": "F. Baresi",
+    "grl_fuente": 95,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "14060930",
+    "nombre": "M. Desailly",
+    "grl_fuente": 92,
+    "pos_fuente": "DFC",
+    "nac": "Francia"
+   },
+   {
+    "sofifa": "13354125",
+    "nombre": "A. Nesta",
+    "grl_fuente": 93,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "14445981",
+    "nombre": "S. Kjær",
+    "grl_fuente": 88,
+    "pos_fuente": "DFC",
+    "nac": "Dinamarca"
+   },
+   {
+    "sofifa": "13840746",
+    "nombre": "A. Costacurta",
+    "grl_fuente": 92,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "14446765",
+    "nombre": "T. Helveg",
+    "grl_fuente": 87,
+    "pos_fuente": "LD",
+    "nac": "Dinamarca"
+   },
+   {
+    "sofifa": "13519286",
+    "nombre": "Dida",
+    "grl_fuente": 90,
+    "pos_fuente": "POR",
+    "nac": "Brasil"
+   }
+  ],
+  "Liga Profesional De Futbol All Stars - FC27 _ SoFIFA": [
+   {
+    "sofifa": "214997",
+    "nombre": "Á. Correa",
+    "grl_fuente": 79,
+    "pos_fuente": "MCO",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "253242",
+    "nombre": "A. Martínez",
+    "grl_fuente": 78,
+    "pos_fuente": "DC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "233959",
+    "nombre": "S. Villa",
+    "grl_fuente": 77,
+    "pos_fuente": "DC",
+    "nac": "Colombia"
+   },
+   {
+    "sofifa": "215270",
+    "nombre": "L. Zelarayán",
+    "grl_fuente": 80,
+    "pos_fuente": "MCO",
+    "nac": "Armenia"
+   },
+   {
+    "sofifa": "245371",
+    "nombre": "T. Almada",
+    "grl_fuente": 78,
+    "pos_fuente": "MCO",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "235467",
+    "nombre": "M. Moreno",
+    "grl_fuente": 78,
+    "pos_fuente": "MCO",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "188988",
+    "nombre": "M. Lanzini",
+    "grl_fuente": 77,
+    "pos_fuente": "MCO",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "70441",
+    "nombre": "A. Luna",
+    "grl_fuente": 76,
+    "pos_fuente": "MCO",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "183898",
+    "nombre": "Á. Di María",
+    "grl_fuente": 81,
+    "pos_fuente": "ED",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "261015",
+    "nombre": "T. Palacios",
+    "grl_fuente": 76,
+    "pos_fuente": "MD",
+    "nac": "Uruguay"
+   },
+   {
+    "sofifa": "207439",
+    "nombre": "L. Paredes",
+    "grl_fuente": 81,
+    "pos_fuente": "MC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "226671",
+    "nombre": "F. Fattori",
+    "grl_fuente": 77,
+    "pos_fuente": "MCD",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "232665",
+    "nombre": "M. Arambarri",
+    "grl_fuente": 78,
+    "pos_fuente": "MC",
+    "nac": "Uruguay"
+   },
+   {
+    "sofifa": "232244",
+    "nombre": "S. Ascacíbar",
+    "grl_fuente": 77,
+    "pos_fuente": "MCD",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "72006",
+    "nombre": "M. Delgado",
+    "grl_fuente": 75,
+    "pos_fuente": "MC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "257185",
+    "nombre": "L. Blanco",
+    "grl_fuente": 77,
+    "pos_fuente": "LI",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "224334",
+    "nombre": "M. Acuña",
+    "grl_fuente": 76,
+    "pos_fuente": "LI",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "272723",
+    "nombre": "L. Di Lollo",
+    "grl_fuente": 76,
+    "pos_fuente": "DFC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "269934",
+    "nombre": "S. Núñez",
+    "grl_fuente": 75,
+    "pos_fuente": "DFC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "192366",
+    "nombre": "N. Otamendi",
+    "grl_fuente": 78,
+    "pos_fuente": "DFC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "228708",
+    "nombre": "L. Martínez Quarta",
+    "grl_fuente": 75,
+    "pos_fuente": "DFC",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "231340",
+    "nombre": "G. Montiel",
+    "grl_fuente": 77,
+    "pos_fuente": "LD",
+    "nac": "Argentina"
+   },
+   {
+    "sofifa": "266844",
+    "nombre": "L. Lozano",
+    "grl_fuente": 76,
+    "pos_fuente": "LD",
+    "nac": "Uruguay"
+   },
+   {
+    "sofifa": "182494",
+    "nombre": "F. Muslera",
+    "grl_fuente": 77,
+    "pos_fuente": "POR",
+    "nac": "Uruguay"
+   },
+   {
+    "sofifa": "229541",
+    "nombre": "Á. Montero",
+    "grl_fuente": 76,
+    "pos_fuente": "POR",
+    "nac": "Colombia"
+   },
+   {
+    "sofifa": "259273",
+    "nombre": "T. Marchiori",
+    "grl_fuente": 76,
+    "pos_fuente": "POR",
+    "nac": "Argentina"
+   }
+  ],
+  "Milan 1991-1995 - FC27 _ SoFIFA": [
+   {
+    "sofifa": "16781964",
+    "nombre": "Daniele Massaro",
+    "grl_fuente": 86,
+    "pos_fuente": "DC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16782006",
+    "nombre": "Marco Simone",
+    "grl_fuente": 86,
+    "pos_fuente": "DC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673611",
+    "nombre": "Dejan Savicevic",
+    "grl_fuente": 89,
+    "pos_fuente": "MCO",
+    "nac": "Montenegro"
+   },
+   {
+    "sofifa": "16673756",
+    "nombre": "Marco van Basten",
+    "grl_fuente": 91,
+    "pos_fuente": "DC",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "16782035",
+    "nombre": "Jean-Pierre Papin",
+    "grl_fuente": 88,
+    "pos_fuente": "DC",
+    "nac": "Francia"
+   },
+   {
+    "sofifa": "16673697",
+    "nombre": "Zvonimir Boban",
+    "grl_fuente": 90,
+    "pos_fuente": "MCO",
+    "nac": "Croacia"
+   },
+   {
+    "sofifa": "16781998",
+    "nombre": "Alberico Evani",
+    "grl_fuente": 86,
+    "pos_fuente": "MI",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673575",
+    "nombre": "Roberto Donadoni",
+    "grl_fuente": 86,
+    "pos_fuente": "MD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16782015",
+    "nombre": "Stefano Eranio",
+    "grl_fuente": 85,
+    "pos_fuente": "MD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673413",
+    "nombre": "Demetrio Albertini",
+    "grl_fuente": 85,
+    "pos_fuente": "MCD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673404",
+    "nombre": "Frank Rijkaard",
+    "grl_fuente": 88,
+    "pos_fuente": "MCD",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "16781938",
+    "nombre": "Marcel Desailly",
+    "grl_fuente": 89,
+    "pos_fuente": "DFC",
+    "nac": "Francia"
+   },
+   {
+    "sofifa": "16673477",
+    "nombre": "Ruud Gullit",
+    "grl_fuente": 91,
+    "pos_fuente": "MCO",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "16673269",
+    "nombre": "P. Maldini",
+    "grl_fuente": 93,
+    "pos_fuente": "LI",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16781926",
+    "nombre": "A. Costacurta",
+    "grl_fuente": 88,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16781990",
+    "nombre": "Filippo Galli",
+    "grl_fuente": 82,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16781920",
+    "nombre": "Franco Baresi",
+    "grl_fuente": 90,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673362",
+    "nombre": "Mauro Tassotti",
+    "grl_fuente": 87,
+    "pos_fuente": "LD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16781973",
+    "nombre": "C. Panucci",
+    "grl_fuente": 83,
+    "pos_fuente": "LD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16670291",
+    "nombre": "Sebastiano Rossi",
+    "grl_fuente": 86,
+    "pos_fuente": "POR",
+    "nac": "Italia"
+   }
+  ],
+  "Milan 2006-2007 - FC27 _ SoFIFA": [
+   {
+    "sofifa": "16764073",
+    "nombre": "F. Inzaghi",
+    "grl_fuente": 82,
+    "pos_fuente": "DC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16764078",
+    "nombre": "A. Gilardino",
+    "grl_fuente": 85,
+    "pos_fuente": "DC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673487",
+    "nombre": "C. Seedorf",
+    "grl_fuente": 87,
+    "pos_fuente": "MCO",
+    "nac": "Países Bajos"
+   },
+   {
+    "sofifa": "16673537",
+    "nombre": "Kaká",
+    "grl_fuente": 90,
+    "pos_fuente": "MCO",
+    "nac": "Brasil"
+   },
+   {
+    "sofifa": "16764063",
+    "nombre": "M. Ambrosini",
+    "grl_fuente": 83,
+    "pos_fuente": "MCD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673451",
+    "nombre": "A. Pirlo",
+    "grl_fuente": 90,
+    "pos_fuente": "MC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673427",
+    "nombre": "G. Gattuso",
+    "grl_fuente": 88,
+    "pos_fuente": "MCD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673309",
+    "nombre": "M. Jankulovski",
+    "grl_fuente": 80,
+    "pos_fuente": "LI",
+    "nac": "República Checa"
+   },
+   {
+    "sofifa": "16764045",
+    "nombre": "P. Maldini",
+    "grl_fuente": 82,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16764051",
+    "nombre": "A. Nesta",
+    "grl_fuente": 91,
+    "pos_fuente": "DFC",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16673369",
+    "nombre": "M. Oddo",
+    "grl_fuente": 81,
+    "pos_fuente": "LD",
+    "nac": "Italia"
+   },
+   {
+    "sofifa": "16764036",
+    "nombre": "Dida",
+    "grl_fuente": 88,
+    "pos_fuente": "POR",
+    "nac": "Brasil"
+   }
+  ]
+ }
+}
