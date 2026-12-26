@@ -4,12 +4,12 @@
 "use strict";
 const D="assets/navidad/arbol/";
 /* [tipo, nombre, desafío, premio] */
-const TOWERS=[{n:"Torre 1",bonus:{gold:1000,stars:30,pack:2},floors:[
+const TOWERS=[{n:"Torre 1",bonus:{gold:1000,stars:30},floors:[
  ["street","Fútbol callejero 5 vs. 5","Elegí cinco y ganá en la cancha del barrio.",{reds:5000,stars:5}],
  ["skill","Juego de habilidad","Superá regates, pases, definición y precisión.",{gold:200,stars:5}],
  ["attack","Ataque enfrentado","Marcá más goles que la IA antes del final.",{pp:300,stars:10}],
  ["quiz","Quiz de fútbol","10 preguntas, 15 segundos cada una. Acertá 7.",{gold:400,stars:10}],
- ["final","Partido final","Vencé a Brasil 1970 con tu once.",{reds:15000,stars:20,pack:1}]]}];
+ ["final","Partido final","Vencé a Brasil 1970 con tu once.",{reds:15000,stars:20,br:1}]]}];
 /* pregunta|correcta|otras tres */
 const Q=[[
 "¿Cuántos jugadores tiene un equipo en cancha?|11|10|9|12",
@@ -32,14 +32,16 @@ const F5=[["POR",50,85],["DFC",24,62],["DFC",76,62],["MC",50,42],["DC",50,17]];
 let slot=null,tw=0,sel=null,dlg=null,pick=[],qz=null,tm=0;
 const done=()=>(NAVIDAD.state().tree||{})[tw]||0;
 const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-const rt=r=>NAVIDAD.rwT(r)+(r.pack?" + sobre":"");
+const rt=r=>NAVIDAD.rwT(r)+(r.pack?" + sobre":"")+(r.br?" + 1 giro Brasil 1970":"");
 function give(r){NAVIDAD.give(r);if(r.pack)NVX.free(r.pack)}
 function win(i){
   if(i!==done())return toast("Piso repetido: el premio ya lo cobraste");
   const n=NAVIDAD.state(),t=TOWERS[tw];(n.tree=n.tree||{})[tw]=i+1;n.prog=Math.min(100,n.prog+2);
   give(t.floors[i][3]);let m="¡Piso "+(i+1)+" superado! "+rt(t.floors[i][3]);
   if(i+1===t.floors.length){give(t.bonus);m+=". Premio de la torre: "+rt(t.bonus)}
-  sel=null;save();hud();toast(m);NAVIDAD.paint();
+  sel=null;save();hud();toast(m);
+  if(t.floors[i][3].br)dlg={br:rt(t.floors[i][3])+(i+1===t.floors.length?". Premio de la torre: "+rt(t.bonus):"")};
+  NAVIDAD.paint();
 }
 function view(){
   const t=TOWERS[tw],d=done(),s=sel??Math.min(d,t.floors.length-1),f=t.floors[s];
@@ -54,6 +56,7 @@ function dialog(){
      :`<h3 class="d">Elegí para ${F5[slot][0]}</h3><button class="gt-b" data-ar="slot:">Volver al equipo</button><div class="gt-xi">${all.filter(p=>!pick.some(id=>id&&P[id].name===p.name)).sort((a,b)=>can(b,F5[slot][0])-can(a,F5[slot][0])).map(p=>`<button data-ar="pk:${p.id}">${card(p,9).replace(" data-p="," data-x=")}</button>`).join("")}</div>`;
     return`<div class="gt-ov gt-full ar-five"><div class="gt-pitch">${slots}</div><div class="gt-side">${side}</div></div>`}
   if(dlg==="quiz"){const q=qz.l[qz.i];return`<div class="ar-ov"><div><p>Pregunta ${qz.i+1}/10, ${q.d}. Aciertos: ${qz.ok}. Quedan <b id="ar-t">${qz.t}</b> s</p><h2>${q.q}</h2><div class="ar-l">${q.o.map(o=>`<button data-ar="ans:${o}">${o}</button>`).join("")}</div><button data-ar="x">Abandonar</button></div></div>`}
+  if(dlg&&dlg.br)return`<div class="ar-ov"><div><h2>¡Le ganaste a Brasil 1970!</h2><p>${dlg.br}</p><p>El giro trae un jugador de ese Brasil.</p><div class="ar-l"><button data-ar="brgo">Usar mi giro de Brasil</button><button data-ar="x">Después</button></div></div></div>`;
   return"";
 }
 function quiz(){
@@ -169,6 +172,7 @@ document.addEventListener("click",e=>{
   else if(k==="play")return play(+v);
   else if(k==="ans")return answer(v);
   else if(k==="x"){dlg=null;clearInterval(tm)}
+  else if(k==="brgo"){dlg=null;return go("caja","br70")}
   else if(k==="slot")slot=v===""?null:+v;
   else if(k==="pk"){pick[slot]=v;slot=null}
   else if(k==="street"){dlg=null;NAVIDAD.paint();return U11.startVs({done:1,arbol:{tw,i:0},five:1,rv:"Barrio FC",dd:1,lo:70,hi:90,gap:0,half:1,team:{form:team().form,slots:pick.slice(),subs:[]},back:"navidad"})}
