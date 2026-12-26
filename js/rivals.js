@@ -29,7 +29,7 @@ function claim(k,d){const r=R(k);if(d>9||r.paid[d]||d<r.best)return;
  r.paid[d]=1;S.reds+=UC[k][d-1];giveRw({gold:ORO[k][d-1]});save();hud();return `${UC[k][d-1]} UCoins rojas y ${ORO[k][d-1]} Oro`}
 const week=()=>Math.floor((Date.now()/864e5+3)/7),WK=[[3,10],[6,25],[10,60]]; /* hitos por modo: solo puntos de mejora */
 /* ORO semanal: un solo premio con 10 victorias sumando los tres modos, según la mejor división de la semana */
-const SEM={1:12000,2:11000,3:10000,4:9000,5:8000,6:7000,7:6000,8:5000,9:4000,10:3000},SEMW=10;
+const SEM={1:10000,2:8500,3:7000,4:5500,5:4000,6:3000,7:2000,8:1200,9:600,10:300},SEMW=10;
 function wk(r){if(!r.wk||r.wk.n!==week())r.wk={n:week(),w:0,c:{}};return r.wk}
 function sem(){const K=Object.keys(M),rs=K.map(R),n=week();let s=S.riv._sem;
  if(!s||s.n!==n)s=S.riv._sem={n,w:rs.reduce((a,r)=>a+wk(r).w,0),best:10,c:0};
@@ -44,7 +44,7 @@ function rewView(){const r=R(mode),d=sel||r.d,got=r.paid[d],ok=!got&&d>=r.best&&
  const rail=[2,1,0,-1,-2].map(o=>{const n=Math.min(8,Math.max(3,d))+o;return n>=1&&n<=10?`<div class="rv-stp ${n===d?"sel":""}">${n===r.d?'<u>Tu división actual</u>':""}${badge(n,(n===d?"on":"")+(n<r.best?" off":""),`data-rv="sel:${n}"`)}${tag(n)}</div>`:'<div class="rv-stp"></div>'}).join("");
  const up=d>9?`<p>División 10 es el punto de partida: no tiene premio de ascenso.</p>`:`<h3 class="d">RECOMPENSAS DE LA <mark>DIVISIÓN ${d}</mark></h3><div class="rv-its">${item("🔴","",f(UC[mode][d-1]),lock)+item(ic("coin"),"",f(ORO[mode][d-1]),lock)}</div>${window.DTS?DTS.riv(mode,d):""}<p>${got?"Ya reclamaste estas recompensas.":d>=r.best?`<button class="go d" data-rv="claim:${d}">RECLAMAR</button>`:"Se desbloquean al llegar a División "+d+"."}</p>`;
  const wkv=`<h3 class="d">RECOMPENSAS SEMANALES: ${w.w} victorias</h3><div class="rv-its">${WK.map(([n,p],i)=>item("🔷",n+" victorias en este modo",f(p),w.c[i]?"✔":w.w<n?"🔒":"",w.w>=n&&!w.c[i]?`<button class="tab" data-rv="wk:${i}">Reclamar</button>`:"")).join("")}</div>`;
- const s=sem(),semv=`<h3 class="d">ORO SEMANAL: ${Math.min(s.w,SEMW)}/${SEMW} victorias (3 modos)</h3><div class="rv-its">${item(ic("coin"),"Mejor división de la semana: "+s.best,f(SEM[s.best]),s.c?"✔":s.w<SEMW?"🔒":"",s.w>=SEMW&&!s.c?`<button class="tab" data-rv="sem">Reclamar</button>`:"")}</div>`;
+ const s=sem(),semv=`<h3 class="d">ORO SEMANAL: ${Math.min(s.w,SEMW)}/${SEMW} victorias (3 modos)</h3><div class="rv-its">${item(ic("coin"),"Mejor división de la semana: "+s.best,f(SEM[s.best]),s.c?"✔":s.w<SEMW?"🔒":"",s.w>=SEMW&&!s.c?`<button class="tab" data-rv="sem">Reclamar</button>`:"")}</div><p>En División ${d} son <b>${SEM[d].toLocaleString("es-AR")} de oro</b> por semana. Cobrás según tu mejor división.</p>`;
  return`<div class="rv rew"><header><button class="rnd" data-rv="v:mode">‹</button><h2 class="d">CAMINO DE RECOMPENSAS</h2><span class="rv-pill">Temporada actual: ${days()} días</span><button class="rnd" data-rv="v:mode">✕</button></header>
  <div class="box rv-rail"><button class="rnd" data-rv="sel:${Math.min(10,d+1)}">‹</button>${rail}<button class="rnd" data-rv="sel:${Math.max(1,d-1)}">›</button></div>
  <div class="box">${semv}</div>

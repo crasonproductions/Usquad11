@@ -19,8 +19,8 @@ const ITEMS=[
   {id:"oro",s:"res",n:"300 Oro",p:10,max:5,r:{gold:300}},
   {id:"uc",s:"res",n:"300 UCOINS",p:15,max:5,r:{reds:300}},
   {id:"mat",s:"res",n:"Material de entrenamiento",p:20,max:5,r:{pp:300},t:"300 puntos de mejora"},
-  {id:"snav",s:"sob",n:"Sobre Navideño",p:35,max:5,pack:1,t:"GRL 78–82: 55% · 83–86: 35% · 87–89: 10%"},
-  {id:"sesp",s:"sob",n:"Sobre Especial",p:60,max:3,pack:2,t:"GRL 83–86: 55% · 87–89: 37% · 90–92: 8%"},
+  {id:"snav",s:"sob",n:"Sobre Navideño",p:35,max:5,pack:1,t:"GRL 78–82: 92% · 83–86: 7,7% · 87–89: 0,3%"},
+  {id:"sesp",s:"sob",n:"Sobre Especial",p:60,max:3,pack:2,t:"GRL 83–86: 98% · 87–88: 1,7% · 89: 0,3%"},
   {id:"giro",s:"gir",n:"Giro de banner",p:80,max:3,spin:1,t:"Elegís el banner al comprar"},
   {id:"drogba",s:"jug",n:"Didier Drogba",p:150,max:1,card:"didier-drogba",t:"DC · GRL 89"},
   {id:"chiesa",s:"jug",n:"Federico Chiesa",p:100,max:1,card:"federico-chiesa",t:"MD · GRL 88"},
@@ -78,7 +78,7 @@ function buy(){
   n.stars-=i.p;c[i.id]=had+1;
   let pl=null,msg="";
   if(i.pack!=null){
-    const prev=NVX.peek(),r=NVX.free(i.pack);
+    const prev=NVX.peek(),r=NVX.shop(i.pack);
     if(r===prev){n.stars+=i.p;c[i.id]=had;dlg=null;save();return}
     pl=r;
   }else if(i.card){(S.inv.navidad=S.inv.navidad||[]).push("mkt:"+i.id);msg=i.n+" ya está en tu colección."}

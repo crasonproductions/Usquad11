@@ -28,10 +28,12 @@ const PK=[
  [3,"Sobre Copo","bola",[[75,70,79],[22,80,84],[3,85,87]],25,100],
  [7,"Sobre Regalo","regalo",[[55,78,82],[35,83,86],[10,87,89]],75,200],
  [12,"Sobre Estrella","globo",[[55,83,86],[37,87,89],[8,90,92]],150,350]];
+/* probabilidades de los sobres COMPRADOS en el Mercado: máximo GRL 89 */
+const SHOP={1:[[92,78,82],[7.7,83,86],[0.3,87,89]],2:[[98,83,86],[1.7,87,88],[0.3,89,89]]};
 let last=null;
 function dupMsg(p,v){const d=document.createElement("div");d.className="dupm";d.textContent="Carta duplicada ("+p.name+"): +"+fmt(v)+" UCOINS";document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}
-function open(i,free){
-  const [cost,,,odds,extra,dup]=PK[i],n=NAVIDAD.state();
+function open(i,free,shop){
+  const [cost,,,base,extra,dup]=PK[i],odds=(shop&&SHOP[i])||base,n=NAVIDAD.state();
   if(!free&&n.stars<cost){toast("Te faltan Estrellas de Navidad");return}
   let r=Math.random()*100,t=odds.find(o=>(r-=o[0])<0)||odds[0];
   const pool=Object.values(P).filter(p=>!/^(nav|chr|mkt|bundle|tienda|ultimate|n_regalo|pas|potw):/.test(p.id)&&p.grl>=t[1]&&p.grl<=t[2]);
@@ -45,5 +47,5 @@ document.addEventListener("click",e=>{
   const t=e.target.closest("[data-ver]");if(!t)return;
   t.closest(".nv-body").classList.toggle("nvx-hide");
 });
-window.NVX={peek:()=>last,tools,free:i=>{open(i,1);return last}};
+window.NVX={peek:()=>last,tools,free:i=>{open(i,1);return last},shop:i=>{open(i,1,1);return last}};
 })();
