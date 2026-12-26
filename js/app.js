@@ -574,7 +574,7 @@ function profile(id){TR=null;const p=P[id],own=owned().some(q=>ck(q)===ck(p)),c=
 /* ===== PANELES ===== */
 function drawer(t){const d=$("#drawer");d.style.display="block";let h="";
  if(t==="mail")h=`<h2 class="d" style="font-size:30px">Buzón</h2><div style="margin-top:10px"><button class="go d" data-act="claimall">RECLAMAR TODO</button></div>${S.mail.map(m=>`<div class="ml ${m.claimed?"dn":""}"><div><b>${m.title}</b><br><small>${m.reds?"🔴 "+fmt(m.reds)+" ":""}${m.gold?"🟡 "+fmt(m.gold)+" ":""}${m.xp?"XP "+m.xp+" ":""}${m.tickets?"🎟 "+m.tickets+" Ticket Navideño ":""}${Object.entries(m.spins||{}).map(([k,n])=>"🎁 "+n+" "+BX[k].n).join(" ")}</small></div><button class="go d" style="font-size:16px;padding:6px 14px" data-claim="${m.id}" ${m.claimed?"disabled":""}>${m.claimed?"Listo":"Reclamar"}</button></div>`).join("")}`;
- else if(t==="cfg")h=`<h2 class="d" style="font-size:30px">Configuración</h2>${platUI()}${window.musUI?musUI():""}<p><button class="go d" onclick="U11CTL()">🎮 CONTROLES TÁCTILES</button></p><p style="margin:10px 0 4px">Nombre</p><input id="nm" maxlength="16" value="${S.name}"><p style="margin:0 0 6px">Copia de seguridad</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><button class="go d" style="font-size:16px;padding:6px 14px" onclick="exportData()">⬇ DESCARGAR DATOS DEL JUGADOR</button><button class="go alt d" style="font-size:16px;padding:6px 14px" onclick="importData()">⬆ IMPORTAR COPIA</button></div><button class="go alt d" data-act="reset">BORRAR PARTIDA</button>`;
+ else if(t==="cfg")h=`<h2 class="d" style="font-size:30px">Configuración</h2>${platUI()}${window.musUI?musUI():""}${window.U11CFGUI?U11CFGUI():""}<p><button class="go d" onclick="U11CTL()">🎮 CONTROLES TÁCTILES</button></p><p style="margin:10px 0 4px">Nombre</p><input id="nm" maxlength="16" value="${S.name}"><p style="margin:0 0 6px">Copia de seguridad</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><button class="go d" style="font-size:16px;padding:6px 14px" onclick="exportData()">⬇ DESCARGAR DATOS DEL JUGADOR</button><button class="go alt d" style="font-size:16px;padding:6px 14px" onclick="importData()">⬆ IMPORTAR COPIA</button></div><button class="go alt d" data-act="reset">BORRAR PARTIDA</button>`;
  else h=`<h2 class="d" style="font-size:30px">Amigos</h2><p style="color:var(--mut);margin-top:10px">La lista de amigos se construye en una etapa posterior.</p>`;
  d.innerHTML=`<div class="in">${h}<br><br><button class="go alt d" data-act="dclose">CERRAR</button></div>`}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-go],[data-box],[data-spin],[data-fspin],[data-fchoice],[data-act],[data-claim],[data-prof],[data-p],[data-slot],[data-bp],[data-pa],[data-form],[data-eprof],[data-train],[data-st],[data-buy],[data-use],[data-up],[data-tr]");if(!t){if(e.target.id==="drawer")$("#drawer").style.display="none";if(e.target.id==="picker")closePk();return}const d=t.dataset;
@@ -1204,16 +1204,29 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-evx]");if(
  const r=e.target.closest("[data-evr]");if(r){const[id,i]=r.dataset.evr.split(":");startEv(id,+i)}});
 /* Desafíos ya ganados: se pueden repetir, pero no pagan nada ni mueven progreso */
 const yaGanado=ev=>!!ev&&(ev.d3?ev.i<((S.d3||{})[ev.d3]||0):ev.oro?ev.stage<(S.oro||0):ev.evt?ev.i<Math.max((S.ev||{})[ev.evt.id]||0,(S.evPaid||{})[ev.evt.id]||0):false);
+/* saltear con 5 o más de ventaja (menos Ataque Enfrentado, prácticas, tutorial y Gol de Oro). Se ejecuta dentro del partido */
+function U11_SALTEAR(){
+ if(!window.CFG.skip)return;
+ setInterval(()=>{
+  /* espera a que terminen el festejo y la repetición del gol */
+  if(!S.run||S.pz||S.asked||window.u11GoalState?.()||S.so||S.after||S.sc[0]-S.sc[1]<5)return;
+  S.asked=1;pauseGame(true);
+  panel('<h1>¡Vas ganando '+S.sc[0]+' - '+S.sc[1]+'!</h1><h2>¿Querés saltear el resto del partido?</h2><button class="btn" id="u11sk">⏭ SALTEAR</button><button class="btn d" id="u11se">SEGUIR JUGANDO</button>');
+  document.getElementById('u11sk').onclick=()=>{S.pz=0;S.run=0;end()};
+  document.getElementById('u11se').onclick=()=>pauseGame(false);
+ },250);
+}
 function startVs(ev){
  if(ev)ev.rep=yaGanado(ev);
  closeVs();EVC=ev||null;
- const c=mkCfg(ev);if(ev&&ev.secs){c.T=ev.secs;const av=i=>c.teams[i].pl.reduce((x,p)=>x+p.grl,0)/c.teams[i].pl.length;c.dif=av(0)-av(1);c.riv=Math.max(.15,Math.min(.65,ev.riv+(av(1)-av(0))/100))}const json=JSON.stringify(c).replace(/</g,"\\u003c"),html=ENGINE.replace("<!--CFGINJECT-->",()=>platCss()+"<script>"+UQ_HAIR_SETUP.toString()+";UQ_HAIR_SETUP(window)<\/script><script>window.CFG="+json+"<\/script>");
+ const c=mkCfg(ev);if(ev&&ev.secs){c.T=ev.secs;const av=i=>c.teams[i].pl.reduce((x,p)=>x+p.grl,0)/c.teams[i].pl.length;c.dif=av(0)-av(1);c.riv=Math.max(.15,Math.min(.65,ev.riv+(av(1)-av(0))/100))}c.skip=!(ev&&(ev.drill||ev.riv||ev.rd==="atk"||ev.tutd!=null||ev.oro));const json=JSON.stringify(c).replace(/</g,"\\u003c"),html=ENGINE.replace("<!--CFGINJECT-->",()=>platCss()+"<script>"+UQ_HAIR_SETUP.toString()+";UQ_HAIR_SETUP(window)<\/script><script>window.CFG="+json+"<\/script>"+(window.U11EXTRA?U11EXTRA():""));
+ const fin=html.lastIndexOf("</body>"),page=html.slice(0,fin)+"<script>("+U11_SALTEAR+")()<\/script>"+html.slice(fin);
  versus(c,ev,()=>{const d=document.createElement("div");d.id="vs";d.innerHTML='<iframe id="vsf" allow="autoplay;fullscreen" title="Partido"></iframe><div id="vsg"></div>';
  document.body.appendChild(d);hostEl=d;
  const fr=d.querySelector("iframe");
  /* el botón que abrió el partido no puede quedarse con el foco: Espacio/Enter lo volvían a "clickear" y reiniciaban el partido */
  try{if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur()}catch(x){}
- fr.addEventListener("load",vsFocus);fr.srcdoc=html;vsFocus();
+ fr.addEventListener("load",vsFocus);fr.srcdoc=page;vsFocus();
  window.addEventListener("keydown",vsKeyGuard,true);window.addEventListener("keyup",vsKeyGuard,true);
  window.addEventListener("message",onMsg)})}
 function vsFocus(){const f=hostEl&&hostEl.querySelector("iframe");if(!f)return;try{f.focus();f.contentWindow&&f.contentWindow.focus()}catch(x){}}
