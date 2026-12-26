@@ -316,7 +316,7 @@ function daily(){const t=diaLocal();if(S.lastLogin===t)return;const y=diaLocal(D
 const shopNames=()=>new Set((S.inv.tienda||[]).map(i=>P[i]&&nz(P[i].name)).filter(Boolean));
 /* Estado por caja: destacados descubiertos, contador de garantía e historial. Los premios externos (Rivals, etc.) no pasan por acá. */
 const esEco=id=>!!ECO.CAJAS[id];
-const limiteDe=id=>id==="n_navidena"?40:ECO.LIMITE;
+const limiteDe=id=>id==="n_navidena"?40:id==="n_goats"?150:ECO.LIMITE;
 const ticketsDe=id=>id==="n_navidena"?(window.NAVIDAD?NAVIDAD.state().tickets:0):(S.spins[id]||0)+(BX[id].dr?S.freeDrafts||0:0);
 const caja=id=>{const c=S.cajas=S.cajas||{};return c[id]=c[id]||{got:[],n:0,h:[]}};
 /* lo comprado en la Tienda ya no sale en ninguna caja */
