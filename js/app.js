@@ -599,12 +599,9 @@ document.addEventListener("input",e=>{if(e.target.id==="pq"&&PK){PK.q=e.target.v
 document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;const m=$("#modal");if(m.style.display==="grid"){closeModal()}else if(PK)closePk()});
 $("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
 /* preferencias de perfil */
-(()=>{let n=0;const ok=()=>{const i=$("#nm");if(!i)return;
- if(btoa(unescape(encodeURIComponent(i.value.trim().toLowerCase())))!=="a2lk"){n=0;toast("Nombre guardado");return}
- if(++n<10)return;n=0;S.gold+=2e4;const a=i.dataset.prev;S.name=a&&a.toLowerCase()!==i.value.trim().toLowerCase()?a:"Jugador";i.value=S.name;save();hud();toast("Listo ✔")};
+(()=>{const ok=()=>{if($("#nm"))toast("Nombre guardado")};
 document.addEventListener("click",e=>{if(e.target.closest("#nmok"))ok()});
-document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="nm"&&!e.repeat){e.preventDefault();ok()}},true);
-document.addEventListener("click",e=>{if(e.target.closest('[data-act="drawer-cfg"]'))n=0},true);})();
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="nm"&&!e.repeat){e.preventDefault();ok()}},true);})();
 /* ===== APERTURA CINEMATOGRÁFICA (solo presenta G.res, nunca lo modifica) ===== */
 const LAD=['#e5e7eb','#4ade80','#a855f7','#fbbf24','#fde68a'],TT=['','¡ESPECIAL!','¡ÉPICA!','¡LEYENDA!','¡ULTIMATE!'],MEGA=['Pelé','Diego Maradona','Ronaldo Nazário','Lionel Messi'];
 let T=[],PT=[],raf=0,cv=null,cx=null,FW=1,FH=1,AC=null,fin=false;

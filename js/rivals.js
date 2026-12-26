@@ -95,6 +95,34 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(!
  else if(a==="play"){const r=R(mode),x=D[r.d],l=team().slots.map(i=>P[i]).filter(Boolean),avg=l.reduce((s,p)=>s+grlOf(p),0)/l.length;
   const [m0,m1]=RG[r.d],tg=m0+Math.random()*(m1-m0);
   S.riv._pend=mode;save();start(mode,{rd:mode,rv:["Atlético Norte","Deportivo Sur","Real Puerto","Unión Central","Sporting Oeste","Racing del Valle"][Math.floor(Math.random()*6)],dd:r.d>7?0:r.d>4?1:2,lo:tg-6,hi:101,gap:tg-avg,drill:mode==="atk"?"atk":0})}});
+/* códigos de nombre: saltan de división como si se ganara cada partido 1-0 */
+const COD={division1ataque:["atk",1],division1vsia:["ia",1],division5:["calle",5]};
+function saltar(k,meta,conOro){const r=R(k),w=wk(r),s=sem(),oro0=S.gold,uc0=S.reds;let n=0;
+ while(r.d>meta&&n<500){const ob=r.best,z=aplicar(k,r,1);n++;w.w++;if(conOro)s.w++;
+  r.h=[{m:k,rv:"Rival FC",a:1,b:0,d:z.delta,f:Date.now()},...r.h].slice(0,5);
+  S.pcred=(S.pcred||0)+50;S.reds+=250;if(conOro)giveRw({gold:20});
+  if(r.best<ob){NAVIDAD.state().tickets++;const d=r.d;
+   if(conOro)claim(k,d);else if(d<=9&&!r.paid[d]){r.paid[d]=1;S.reds+=UC[k][d-1]}}}
+ sem();save();hud();return{n,d:r.d,oro:S.gold-oro0,uc:S.reds-uc0}}
+function codigo(c){const [k,meta]=COD[c],r=R(k);
+ if(r.d<=meta)return toast(`Ya estás en División ${r.d} de ${M[k]}`);
+ document.getElementById("codv")?.remove();
+ const o=document.createElement("div");o.id="codv";o.style.cssText="position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#000c;color:#fff;text-align:center;padding:16px";
+ const bt="border:0;border-radius:22px;padding:12px 24px;margin:6px;font-weight:800;font-size:17px;cursor:pointer;";
+ o.innerHTML=`<div style="background:#0b1550;border:2px solid #2bd0e8;border-radius:14px;padding:22px;max-width:420px"><h2>${M[k]}: ir a División ${meta}</h2><p>¿Querés recibir el Oro?</p><button data-c="1" style="${bt}background:#ffd21f;color:#221">Sí, con Oro</button><button data-c="0" style="${bt}background:#14d9a0;color:#022">No, sin Oro</button><br><button data-c="x" style="${bt}background:#334;color:#fff">Cancelar</button></div>`;
+ o.onclick=e=>{e.stopPropagation();const v=e.target.dataset.c;if(!v)return;o.remove();if(v==="x")return;
+  const z=saltar(k,meta,v==="1");toast(`División ${z.d}: ${z.n} victorias 1-0, +${z.uc} UCoins, +${z.oro} Oro`);if(cur==="partidos")go("partidos")};
+ document.body.appendChild(o)}
+function leer(id,previo){const i=document.getElementById(id);if(!i)return;const c=i.value.trim().toLowerCase();if(!Object.hasOwn(COD,c))return;
+ const a=previo(i);i.value=a&&!Object.hasOwn(COD,a.trim().toLowerCase())?a:"Jugador";
+ if(id==="nm"){S.name=i.value;save();hud()}
+ setTimeout(()=>codigo(c),0)}
+/* en captura: se restaura el nombre anterior antes de que el juego lo guarde */
+window.addEventListener("click",e=>{const t=e.target;if(!t.closest)return;
+ if(t.closest("#nmok"))leer("nm",i=>i.dataset.prev);
+ else if(t.closest("#pf [data-g]"))leer("un",()=>S.name);
+ else if(document.getElementById("tn")&&t.closest("button"))leer("tn",()=>S.name)},true);
+window.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.repeat&&e.target.id==="nm")leer("nm",i=>i.dataset.prev)},true);
 window.ORO=o=>start("oro",o);
 /* el botón Partidos del menú siempre vuelve a la pantalla principal */
 document.addEventListener("click",e=>{if(e.target.closest('[data-go="partidos"]')){view="";msg="";document.getElementById("d3m")?.remove()}},true);
